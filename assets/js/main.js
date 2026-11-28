@@ -375,8 +375,20 @@
     pflb.hidden = true;
     pflb.setAttribute('aria-hidden', 'true');
     document.body.classList.remove('is-locked');
+    if (/^#pf-\d+$/.test(location.hash)) {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
     if (pfOpener && pfOpener.focus) pfOpener.focus({ preventScroll: true });
     pfOpener = null;
+  }
+
+  /* deep link: /#pf-3 opens the third work */
+  function pfFromHash() {
+    var m = /^#pf-(\d+)$/.exec(location.hash);
+    if (!m || !pflb || !pflb.hidden) return;
+    var list = pfVisible();
+    var item = list[parseInt(m[1], 10) - 1];
+    if (item) pfOpen(item);
   }
 
   function pfStep(dir) {
@@ -405,6 +417,8 @@
       if (e.key === 'ArrowLeft') { pfStep(-1); return; }
       if (e.key === 'ArrowRight') { pfStep(1); }
     });
+    window.addEventListener('hashchange', pfFromHash);
+    pfFromHash();
   }
 
   /* ---------- anchor offset for fixed header ---------- */
