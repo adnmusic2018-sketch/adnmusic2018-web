@@ -413,7 +413,7 @@ i,em{font-style:normal}
 .field.is-error input,.field.is-error textarea{border-color:#b4563a}
 
 .form__foot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:8px}
-.form__note{font-size:.7rem;line-height:1.8;color:var(--mute);max-width:34ch}
+.form__note{flex:1 1 100%;order:2;font-size:.72rem;line-height:1.85;color:var(--mute);max-width:52ch}
 .form__status{grid-column:1/-1;font-size:.74rem;color:var(--dim);min-height:1.2em}
 
 /* ---------- footer ---------- */
