@@ -295,6 +295,118 @@
     syncRate();
   }
 
+  /* ---------- portfolio filter + viewer ---------- */
+  var pfgrid = document.getElementById('pfgrid');
+  var pfcount = document.getElementById('pfcount');
+  var pfbtns = Array.prototype.slice.call(document.querySelectorAll('.pfbtn'));
+  var pfitems = pfgrid ? Array.prototype.slice.call(pfgrid.querySelectorAll('.pfitem')) : [];
+  var pflb = document.getElementById('pflb');
+  var pflbImg = document.getElementById('pflbImg');
+  var pfIndex = 0;
+  var pfOpener = null;
+
+  function pfVisible() {
+    return pfitems.filter(function (el) { return !el.classList.contains('is-hidden'); });
+  }
+
+  function applyFilter(key) {
+    pfitems.forEach(function (el) {
+      var roles = (el.getAttribute('data-roles') || '').split(/\s+/);
+      var show = key === 'all' || roles.indexOf(key) !== -1;
+      el.classList.toggle('is-hidden', !show);
+    });
+    pfbtns.forEach(function (b) {
+      var on = b.getAttribute('data-filter') === key;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (pfcount) {
+      var num = pfcount.querySelector('b');
+      if (num) num.textContent = String(pfVisible().length);
+    }
+    if (pfgrid) {
+      pfgrid.classList.remove('is-fade');
+      void pfgrid.offsetWidth;
+      pfgrid.classList.add('is-fade');
+    }
+  }
+
+  pfbtns.forEach(function (b) {
+    b.addEventListener('click', function () { applyFilter(b.getAttribute('data-filter')); });
+  });
+
+  function pfRender(item) {
+    if (!item) return;
+    var media = item.querySelector('.pfcard__media img');
+    var artist = item.getAttribute('data-artist') || '';
+    var title = item.getAttribute('data-title') || '';
+    var roles = item.getAttribute('data-roles-label') || '';
+    var list = pfVisible();
+    if (pflbImg && media) {
+      pflbImg.src = media.getAttribute('src');
+      pflbImg.alt = artist + ' — ' + title;
+    }
+    var a = document.getElementById('pflbArtist');
+    var t = document.getElementById('pflbTitle');
+    var r = document.getElementById('pflbRoles');
+    var link = document.getElementById('pflbLink');
+    var idx = document.getElementById('pflbIdx');
+    if (a) a.textContent = artist;
+    if (t) t.textContent = title;
+    if (r) r.textContent = roles;
+    if (link) link.href = item.getAttribute('data-href') || '#';
+    pfIndex = list.indexOf(item);
+    if (idx) idx.textContent = (pfIndex + 1) + ' / ' + list.length;
+  }
+
+  function pfOpen(item) {
+    if (!pflb) return;
+    pfRender(item);
+    pfOpener = item.querySelector('.pfcard');
+    pflb.hidden = false;
+    pflb.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('is-locked');
+    var x = pflb.querySelector('.pflb__x');
+    if (x) x.focus({ preventScroll: true });
+  }
+
+  function pfClose() {
+    if (!pflb || pflb.hidden) return;
+    pflb.hidden = true;
+    pflb.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('is-locked');
+    if (pfOpener && pfOpener.focus) pfOpener.focus({ preventScroll: true });
+    pfOpener = null;
+  }
+
+  function pfStep(dir) {
+    var list = pfVisible();
+    if (!list.length) return;
+    pfIndex = (pfIndex + dir + list.length) % list.length;
+    pfRender(list[pfIndex]);
+  }
+
+  pfitems.forEach(function (el) {
+    var btn = el.querySelector('.pfcard');
+    if (btn) btn.addEventListener('click', function () { pfOpen(el); });
+  });
+
+  if (pflb) {
+    Array.prototype.slice.call(pflb.querySelectorAll('[data-pf-close]')).forEach(function (b) {
+      b.addEventListener('click', pfClose);
+    });
+    var prev = pflb.querySelector('[data-pf-prev]');
+    var next = pflb.querySelector('[data-pf-next]');
+    if (prev) prev.addEventListener('click', function () { pfStep(-1); });
+    if (next) next.addEventListener('click', function () { pfStep(1); });
+    document.addEventListener('keydown', function (e) {
+      if (pflb.hidden) return;
+      if (e.key === 'Escape') { pfClose(); return; }
+      if (e.key === 'ArrowLeft') { pfStep(-1); return; }
+      if (e.key === 'ArrowRight') { pfStep(1); }
+    });
+  }
+
   /* ---------- anchor offset for fixed header ---------- */
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href^="#"]');

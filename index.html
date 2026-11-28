@@ -35,7 +35,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=23">
+<link rel="stylesheet" href="assets/css/style.css?v=24">
 <script>document.documentElement.classList.add('js');</script>
 <noscript><style>#rate[hidden]{display:block!important}</style></noscript>
 
@@ -112,6 +112,7 @@
 
     <nav class="nav" id="nav" aria-label="Main menu">
       <a href="#work">WORKS</a>
+      <a href="#portfolio">PORTFOLIO</a>
       <a href="#service">SERVICES</a>
       <a href="#rate">RATE</a>
       <a href="#studio">STUDIO</a>
@@ -160,7 +161,6 @@
             <a class="btn btn--solid" href="#contact"><span data-i18n="hero.cta">프로젝트 문의</span><span class="arr" aria-hidden="true">→</span></a>
             <a class="btn btn--line" href="#work" data-i18n="hero.cta2">대표 작업물</a>
           </div>
-          <p class="hero__badge">Neve 1073 · Neumann U87 Ai · Pro Tools | Carbon · Barefoot 01</p>
         </div>
 
         <aside class="recent">
@@ -194,11 +194,6 @@
           <li><b data-count="3">3</b><span data-i18n="stats.producers">Producers</span></li>
           <li><b data-count="100">100</b><span data-i18n="stats.tracks">Tracks a year</span></li>
         </ul>
-        <p class="hero__credits">
-          <span data-i18n="hero.creditsLabel">Selected credits</span>
-          <em data-i18n="hero.cred1">Samuel — NOW 이후 앨범 · Record / Vocal Edit</em>
-          <em data-i18n="hero.cred2">Woogon · Chil Label · HYNN</em>
-        </p>
       </div>
     </div>
   </section>
@@ -295,11 +290,124 @@
     </div>
   </section>
 
-  <!-- ============ 02 SERVICE ============ -->
-  <section class="sec sec--service" id="service">
+  <!-- ============ 02 PORTFOLIO ============ -->
+  <section class="sec sec--portfolio" id="portfolio">
     <div class="wrap">
       <div class="shead reveal">
         <p class="label"><span class="label__n">02</span></p>
+        <div class="shead__row">
+          <h2 class="h2">PORTFOLIO</h2>
+          <p class="shead__txt" data-i18n="pf.txt">앨범 커버로 보는 작업 이력. 역할별로 모아 볼 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="pffilter reveal">
+        <div class="pffilter__btns" role="group" aria-label="작업 역할 필터" data-i18n-aria="pf.filterAria">
+          <button type="button" class="pfbtn is-active" data-filter="all" aria-pressed="true">ALL<i>6</i></button>
+          <button type="button" class="pfbtn" data-filter="record" aria-pressed="false">RECORD<i>4</i></button>
+          <button type="button" class="pfbtn" data-filter="mixmaster" aria-pressed="false">MIX &amp; MASTER<i>2</i></button>
+          <button type="button" class="pfbtn" data-filter="live" aria-pressed="false">LIVE<i>1</i></button>
+          <button type="button" class="pfbtn" data-filter="a2z" aria-pressed="false">A TO Z<i>1</i></button>
+        </div>
+        <p class="pfcount" id="pfcount" aria-live="polite"><b>6</b><span data-i18n="pf.total">/ 6개 작업</span></p>
+      </div>
+
+      <ul class="pfgrid reveal" id="pfgrid">
+        <li class="pfitem" data-roles="record" data-artist="Samuel" data-title="SAMUELITO" data-roles-label="Record · Record Direct" data-href="https://www.melon.com/album/detail.htm?albumId=13716867">
+          <button class="pfcard" type="button" aria-label="Samuel — SAMUELITO, Record · Record Direct">
+            <span class="pfcard__media"><img src="assets/img/work-samuelito.webp" alt="Samuel — SAMUELITO album cover" width="600" height="600" loading="lazy" decoding="async"><span class="pfcard__view" aria-hidden="true"><span data-i18n="pf.view">보기</span></span></span>
+            <span class="pfcard__cap">
+              <span class="pfcard__artist">Samuel</span>
+              <span class="pfcard__title">SAMUELITO</span>
+              <span class="pfcard__roles">Record · Record Direct</span>
+            </span>
+          </button>
+        </li>
+
+        <li class="pfitem" data-roles="record" data-artist="Samuel" data-title="Rockstar" data-roles-label="Record · Record Direct" data-href="https://www.youtube.com/watch?v=jYNMpLOoKsg">
+          <button class="pfcard" type="button" aria-label="Samuel — Rockstar, Record · Record Direct">
+            <span class="pfcard__media"><img src="assets/img/work-rockstar.webp" alt="Samuel — Rockstar video still" width="1280" height="720" loading="lazy" decoding="async"><span class="pfcard__view" aria-hidden="true"><span data-i18n="pf.view">보기</span></span></span>
+            <span class="pfcard__cap">
+              <span class="pfcard__artist">Samuel</span>
+              <span class="pfcard__title">Rockstar</span>
+              <span class="pfcard__roles">Record · Record Direct</span>
+            </span>
+          </button>
+        </li>
+
+        <li class="pfitem" data-roles="record" data-artist="Samuel" data-title="Now" data-roles-label="Record · Vocal Edit" data-href="https://www.melon.com/album/detail.htm?albumId=11469003">
+          <button class="pfcard" type="button" aria-label="Samuel — Now, Record · Vocal Edit">
+            <span class="pfcard__media"><img src="assets/img/work-now.webp" alt="Samuel — Now album cover" width="1000" height="1000" loading="lazy" decoding="async"><span class="pfcard__view" aria-hidden="true"><span data-i18n="pf.view">보기</span></span></span>
+            <span class="pfcard__cap">
+              <span class="pfcard__artist">Samuel</span>
+              <span class="pfcard__title">Now</span>
+              <span class="pfcard__roles">Record · Vocal Edit</span>
+            </span>
+          </button>
+        </li>
+
+        <li class="pfitem" data-roles="mixmaster" data-artist="Woogon" data-title="Keep Going" data-roles-label="Mix · Mastering" data-href="https://www.melon.com/album/detail.htm?albumId=12830601">
+          <button class="pfcard" type="button" aria-label="Woogon — Keep Going, Mix · Mastering">
+            <span class="pfcard__media"><img src="assets/img/work-keepgoing.webp" alt="Woogon — Keep Going album cover" width="1000" height="1000" loading="lazy" decoding="async"><span class="pfcard__view" aria-hidden="true"><span data-i18n="pf.view">보기</span></span></span>
+            <span class="pfcard__cap">
+              <span class="pfcard__artist">Woogon</span>
+              <span class="pfcard__title">Keep Going</span>
+              <span class="pfcard__roles">Mix · Mastering</span>
+            </span>
+          </button>
+        </li>
+
+        <li class="pfitem" data-roles="a2z" data-artist="Chil Label" data-title="시선 feat. 초아" data-roles-label="A to Z" data-href="https://www.youtube.com/watch?v=M8cKWYYd25A">
+          <button class="pfcard" type="button" aria-label="Chil Label — 시선 feat. 초아, A to Z">
+            <span class="pfcard__media"><img src="assets/img/work-siseon.webp" alt="Chil Label — 시선 feat. 초아 video still" width="1280" height="720" loading="lazy" decoding="async"><span class="pfcard__view" aria-hidden="true"><span data-i18n="pf.view">보기</span></span></span>
+            <span class="pfcard__cap">
+              <span class="pfcard__artist">Chil Label</span>
+              <span class="pfcard__title">시선 <em>feat. 초아</em></span>
+              <span class="pfcard__roles">A to Z</span>
+            </span>
+          </button>
+        </li>
+
+        <li class="pfitem" data-roles="record mixmaster live" data-artist="Chil Live" data-title="HYNN" data-roles-label="Live Record · Mix · Mastering" data-href="https://www.youtube.com/watch?v=N7chdnPdL50">
+          <button class="pfcard" type="button" aria-label="Chil Live — HYNN, Live Record · Mix · Mastering">
+            <span class="pfcard__media"><img src="assets/img/work-hynn.webp" alt="Chil Live — HYNN live still" width="1280" height="720" loading="lazy" decoding="async"><span class="pfcard__view" aria-hidden="true"><span data-i18n="pf.view">보기</span></span></span>
+            <span class="pfcard__cap">
+              <span class="pfcard__artist">Chil Live</span>
+              <span class="pfcard__title">HYNN</span>
+              <span class="pfcard__roles">Live Record · Mix · Mastering</span>
+            </span>
+          </button>
+        </li>
+      </ul>
+
+      <div class="pflb" id="pflb" hidden>
+        <div class="pflb__scrim" data-pf-close></div>
+        <div class="pflb__panel" role="dialog" aria-modal="true" aria-label="포트폴리오 크게 보기" data-i18n-aria="pf.dialogAria">
+          <button class="pflb__x" type="button" data-pf-close aria-label="닫기" data-i18n-aria="pf.close">✕</button>
+          <figure class="pflb__fig"><img id="pflbImg" src="assets/img/work-samuelito.webp" alt="" width="1000" height="1000" decoding="async"></figure>
+          <div class="pflb__info">
+            <p class="pflb__artist" id="pflbArtist">Samuel</p>
+            <h3 class="pflb__title" id="pflbTitle">SAMUELITO</h3>
+            <p class="pflb__roles" id="pflbRoles">Record · Record Direct</p>
+            <div class="pflb__foot">
+              <a class="pflb__link" id="pflbLink" href="#" target="_blank" rel="noopener"><span data-i18n="pf.listen">듣기 / 보기</span><i aria-hidden="true">↗</i></a>
+              <div class="pflb__nav">
+                <button class="pflb__arrow" type="button" data-pf-prev aria-label="이전 작업" data-i18n-aria="pf.prev">←</button>
+                <span class="pflb__idx" id="pflbIdx">1 / 6</span>
+                <button class="pflb__arrow" type="button" data-pf-next aria-label="다음 작업" data-i18n-aria="pf.next">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 SERVICE ============ -->
+  <section class="sec sec--service" id="service">
+    <div class="wrap">
+      <div class="shead reveal">
+        <p class="label"><span class="label__n">03</span></p>
         <div class="shead__row">
           <h2 class="h2">SERVICES</h2>
           <p class="shead__txt" data-i18n="svc.txt">작곡부터 마스터링까지, 한 팀이 끝까지.</p>
@@ -375,14 +483,14 @@
     </div>
   </section>
 
-  <!-- ============ 03 RATE (collapsed by default) ============ -->
+  <!-- ============ 04 RATE (collapsed by default) ============ -->
   <section class="sec sec--rate" id="rate" hidden>
     <div class="wrap">
       <button class="rateclose" type="button" data-rate-close aria-label="단가표 닫기" data-i18n-aria="rate.closeAria">
         <span data-i18n="rate.close">단가표 닫기</span><i aria-hidden="true">✕</i>
       </button>
       <div class="shead reveal">
-        <p class="label"><span class="label__n">03</span></p>
+        <p class="label"><span class="label__n">04</span></p>
         <div class="shead__row">
           <h2 class="h2">STUDIO RATE</h2>
           <p class="shead__txt" data-i18n="rate.txt">작업 범위에 따라 조정되며, 문의 후 확정됩니다.</p>
@@ -446,11 +554,11 @@
     </div>
   </section>
 
-  <!-- ============ 04 STUDIO ============ -->
+  <!-- ============ 05 STUDIO ============ -->
   <section class="sec sec--studio" id="studio">
     <div class="wrap">
       <div class="shead reveal">
-        <p class="label"><span class="label__n">04</span></p>
+        <p class="label"><span class="label__n">05</span></p>
         <div class="shead__row">
           <h2 class="h2">STUDIO &amp; GEAR</h2>
           <p class="shead__txt" data-i18n="about.txt">8년, 세 명의 프로듀서, 연 100곡 이상.</p>
@@ -560,11 +668,11 @@
     </div>
   </section>
 
-  <!-- ============ 05 PROCESS ============ -->
+  <!-- ============ 06 PROCESS ============ -->
   <section class="sec sec--process">
     <div class="wrap">
       <div class="shead reveal">
-        <p class="label"><span class="label__n">05</span></p>
+        <p class="label"><span class="label__n">06</span></p>
         <div class="shead__row">
           <h2 class="h2">PROCESS</h2>
           <p class="shead__txt" data-i18n="guide.txt">세 가지만 준비하시면 됩니다.</p>
@@ -591,12 +699,12 @@
     </div>
   </section>
 
-  <!-- ============ 06 FAQ ============ -->
+  <!-- ============ 07 FAQ ============ -->
   <section class="sec sec--faq" id="faq">
     <div class="wrap">
       <div class="faqwrap">
         <div class="faqside reveal">
-          <p class="label"><span class="label__n">06</span></p>
+          <p class="label"><span class="label__n">07</span></p>
           <h2 class="h2">FAQ</h2>
           <p class="faqside__txt" data-i18n="faq.side">찾는 답이 없으면 메일로 물어보세요.</p>
           <a class="linkline" href="#contact"><span data-i18n="nav.faq2">문의</span><span aria-hidden="true">→</span></a>
@@ -632,13 +740,13 @@
     </div>
   </section>
 
-  <!-- ============ 07 CONTACT ============ -->
+  <!-- ============ 08 CONTACT ============ -->
   <section class="sec sec--contact" id="contact">
     <div class="contact__bg" aria-hidden="true"><img src="assets/img/hero-mosaic.webp" alt="" width="1196" height="696" loading="lazy" decoding="async"></div>
     <div class="wrap">
       <div class="cgrid">
         <div class="cinfo reveal">
-          <p class="label"><span class="label__n">07</span></p>
+          <p class="label"><span class="label__n">08</span></p>
           <h2 class="h2">CONTACT</h2>
           <p class="cinfo__lead" data-i18n="contact.lead">작업 내용과 일정, 레퍼런스를 함께 보내주세요.</p>
 
@@ -715,6 +823,7 @@
       </div>
       <nav class="foot__nav" aria-label="Footer menu">
         <a href="#work" data-i18n="nav.work">작업물</a>
+        <a href="#portfolio" data-i18n="nav.portfolio">포트폴리오</a>
         <a href="#service" data-i18n="nav.service">서비스</a>
         <a href="#rate" data-i18n="nav.rate">단가</a>
         <a href="#studio" data-i18n="nav.studio">스튜디오</a>
@@ -738,7 +847,7 @@
   </div>
 </footer>
 
-<script src="assets/js/i18n.js?v=23" defer></script>
-<script src="assets/js/main.js?v=23" defer></script>
+<script src="assets/js/i18n.js?v=24" defer></script>
+<script src="assets/js/main.js?v=24" defer></script>
 </body>
 </html>

@@ -281,13 +281,6 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
   margin-bottom:clamp(26px,3.4vw,38px);
 }
 .hero__acts{display:flex;align-items:center;gap:clamp(14px,2vw,26px);flex-wrap:wrap}
-.hero__badge{
-  display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;
-  margin-top:clamp(18px,2.4vw,26px);
-  padding:7px 12px;border:1px solid rgba(242,239,233,.2);border-radius:var(--r);
-  font-size:.62rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;
-  color:rgba(242,239,233,.66);
-}
 
 .recent{
   justify-self:end;width:100%;
@@ -327,9 +320,6 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
   letter-spacing:-.02em;font-variant-numeric:tabular-nums;
 }
 .stats span{font-size:.58rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:rgba(242,239,233,.55)}
-.hero__credits{display:flex;flex-direction:column;gap:5px;text-align:right}
-.hero__credits span{font-size:.56rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:rgba(242,239,233,.5)}
-.hero__credits em{font-size:.84rem;font-weight:500;color:rgba(242,239,233,.86);letter-spacing:.01em}
 
 /* ---------- quote (between hero and work) ---------- */
 .quote{
@@ -442,7 +432,135 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
 .work__c i{opacity:0;transform:translate(-3px,2px);transition:opacity .35s,transform .35s,color .35s}
 .work:hover .work__c i{opacity:1;transform:none;color:var(--accent)}
 
-/* ---------- 02 service ---------- */
+/* ---------- 02 portfolio ---------- */
+.sec--portfolio{background:var(--ink-2);border-top:1px solid var(--line-2)}
+
+.pffilter{
+  display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;
+  padding-bottom:clamp(16px,2vw,22px);
+  border-bottom:1px solid var(--line);
+  margin-bottom:clamp(22px,3vw,34px);
+}
+.pffilter__btns{display:flex;flex-wrap:wrap;gap:7px}
+.pfbtn{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:8px 14px;border:1px solid rgba(242,239,233,.16);border-radius:999px;
+  background:none;cursor:pointer;
+  font-family:var(--latin);font-size:.6rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--dim);
+  transition:color .3s,border-color .3s,background .3s;
+}
+.pfbtn i{font-size:.54rem;font-weight:500;letter-spacing:.04em;color:var(--mute);font-variant-numeric:tabular-nums;transition:color .3s}
+.pfbtn:hover{color:var(--paper);border-color:rgba(242,239,233,.38)}
+.pfbtn.is-active{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.pfbtn.is-active i{color:rgba(8,8,10,.5)}
+.pfcount{
+  font-family:var(--latin);font-size:.62rem;font-weight:600;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--mute);font-variant-numeric:tabular-nums;
+}
+.pfcount b{color:var(--paper);font-weight:700;margin-right:4px}
+
+.pfgrid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(22px,2.6vw,34px) clamp(14px,1.8vw,22px);
+}
+.pfitem{display:block}
+.pfitem.is-hidden{display:none}
+.pfgrid.is-fade .pfitem:not(.is-hidden){animation:pfFade .5s var(--ease) both}
+@keyframes pfFade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.pfcard{display:block;width:100%;padding:0;border:0;background:none;text-align:left;color:inherit;cursor:pointer}
+.pfcard__media{position:relative;display:block;overflow:hidden;aspect-ratio:1/1;background:var(--ink-3)}
+.pfcard__media img{
+  width:100%;height:100%;object-fit:cover;
+  filter:saturate(.92) contrast(1.02) brightness(.94);
+  transition:transform 1s var(--ease),filter .6s var(--ease);
+}
+.pfcard:hover .pfcard__media img,.pfcard:focus-visible .pfcard__media img{transform:scale(1.04);filter:none}
+.pfcard__media::after{
+  content:"";position:absolute;inset:auto 0 0;height:46%;
+  background:linear-gradient(180deg,rgba(8,8,10,0),rgba(8,8,10,.6));
+  opacity:0;transition:opacity .45s var(--ease);pointer-events:none;
+}
+.pfcard:hover .pfcard__media::after,.pfcard:focus-visible .pfcard__media::after{opacity:1}
+.pfcard__view{
+  position:absolute;left:12px;bottom:12px;z-index:1;
+  display:inline-flex;align-items:center;gap:5px;
+  padding:6px 10px;border:1px solid rgba(242,239,233,.4);border-radius:999px;
+  font-family:var(--latin);font-size:.54rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--paper);background:rgba(8,8,10,.32);
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+  opacity:0;transform:translateY(6px);
+  transition:opacity .4s var(--ease),transform .4s var(--ease);
+}
+.pfcard__view::after{content:"↗";font-size:.6rem;line-height:1}
+.pfcard:hover .pfcard__view,.pfcard:focus-visible .pfcard__view{opacity:1;transform:none}
+.pfcard__cap{display:block;padding-top:12px;margin-top:11px;border-top:1px solid var(--line-2)}
+.pfcard__artist{
+  display:block;font-family:var(--latin);font-size:.57rem;font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--mute);
+}
+.pfcard__title{display:block;margin-top:3px;font-size:.94rem;font-weight:600;letter-spacing:-.015em;line-height:1.35;color:var(--paper)}
+.pfcard__title em{color:var(--mute);font-size:.86em;font-weight:400;margin-left:2px}
+.pfcard__roles{display:block;margin-top:4px;font-size:.62rem;letter-spacing:.06em;color:var(--mute);transition:color .35s}
+.pfcard:hover .pfcard__roles,.pfcard:focus-visible .pfcard__roles{color:var(--accent)}
+
+/* portfolio lightbox */
+.pflb{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:clamp(10px,3vw,40px)}
+.pflb[hidden]{display:none}
+.pflb__scrim{position:absolute;inset:0;background:rgba(4,4,6,.93);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:pfLbFade .35s var(--ease) both}
+.pflb__panel{
+  position:relative;z-index:1;
+  width:min(1060px,100%);max-height:calc(100svh - 24px);
+  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  background:var(--ink-3);border:1px solid rgba(242,239,233,.14);
+  animation:pfLbIn .45s var(--ease) both;
+  overflow:hidden;
+}
+@keyframes pfLbFade{from{opacity:0}to{opacity:1}}
+@keyframes pfLbIn{from{opacity:0;transform:translateY(12px) scale(.99)}to{opacity:1;transform:none}}
+.pflb__fig{margin:0;display:grid;place-items:center;background:#000;min-height:0}
+.pflb__fig img{width:100%;height:100%;max-height:calc(100svh - 26px);object-fit:contain}
+.pflb__info{
+  display:flex;flex-direction:column;justify-content:center;gap:6px;
+  padding:clamp(22px,3.4vw,42px);min-width:0;
+}
+.pflb__artist{
+  font-family:var(--latin);font-size:.6rem;font-weight:600;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--accent);
+}
+.pflb__title{font-size:clamp(1.3rem,2vw,1.7rem);font-weight:700;letter-spacing:-.03em;line-height:1.25;color:var(--paper)}
+.pflb__roles{margin-top:4px;font-size:.76rem;letter-spacing:.04em;color:var(--dim)}
+.pflb__foot{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  margin-top:clamp(20px,3vw,32px);padding-top:clamp(16px,2vw,22px);
+  border-top:1px solid var(--line-2);
+}
+.pflb__link{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.76rem;font-weight:600;letter-spacing:.01em;color:var(--paper);
+  border-bottom:1px solid var(--line);padding-bottom:5px;
+  transition:border-color .3s,gap .3s;
+}
+.pflb__link:hover{border-bottom-color:var(--paper);gap:12px}
+.pflb__nav{display:flex;align-items:center;gap:10px}
+.pflb__arrow{
+  width:34px;height:34px;display:grid;place-items:center;
+  border:1px solid rgba(242,239,233,.22);border-radius:50%;background:none;cursor:pointer;
+  font-size:.8rem;color:var(--dim);transition:color .3s,border-color .3s,background .3s;
+}
+.pflb__arrow:hover{color:var(--ink);background:var(--paper);border-color:var(--paper)}
+.pflb__idx{font-family:var(--latin);font-size:.6rem;font-weight:600;letter-spacing:.1em;color:var(--mute);font-variant-numeric:tabular-nums}
+.pflb__x{
+  position:absolute;top:12px;right:12px;z-index:2;
+  width:36px;height:36px;display:grid;place-items:center;
+  border:1px solid rgba(242,239,233,.22);border-radius:50%;
+  background:rgba(8,8,10,.6);color:var(--paper);cursor:pointer;font-size:.76rem;
+  transition:color .3s,background .3s,border-color .3s;
+}
+.pflb__x:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+
+/* ---------- 03 service ---------- */
 .svcs{border-top:1px solid var(--line);margin-top:clamp(8px,1.6vw,20px)}
 .svc{
   display:grid;
@@ -840,9 +958,13 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
   .hero__main{grid-template-columns:1fr;align-items:start;padding-top:clamp(28px,6vh,64px)}
   .recent{display:none}
   .hero__foot{flex-direction:column;align-items:flex-start;gap:20px}
-  .hero__credits{text-align:left}
 
   .works{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pfgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pflb{padding:8px}
+  .pflb__panel{grid-template-columns:1fr;max-height:calc(100svh - 16px);overflow-y:auto}
+  .pflb__fig img{max-height:min(56svh,520px)}
+  .pflb__info{padding:20px 20px 24px}
   .faqwrap{grid-template-columns:1fr;gap:clamp(24px,4vw,40px)}
   .faqside{position:static}
   .faqside__txt{max-width:46ch}
@@ -861,13 +983,20 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
   .hero__eyebrow{font-size:.55rem;letter-spacing:.14em;gap:8px}
   .hero__lead br{display:none}
   .hero__line{font-size:.62rem;letter-spacing:.13em}
-  .hero__badge{font-size:.55rem;letter-spacing:.07em;padding:6px 10px}
   .stats{gap:16px;width:100%}
   .stats li+li{padding-left:16px}
   .stats b{font-size:1.3rem}
   .stats span{font-size:.52rem;letter-spacing:.14em}
 
   .works{gap:24px 12px}
+  .pfgrid{gap:20px 10px}
+  .pffilter{gap:12px 16px;align-items:flex-start;flex-direction:column}
+  .pfbtn{padding:7px 12px;font-size:.55rem;letter-spacing:.12em}
+  .pfcount{display:none}
+  .pfcard__cap{padding-top:10px;margin-top:9px}
+  .pfcard__title{font-size:.84rem}
+  .pfcard__roles{font-size:.56rem}
+  .pfcard__view{left:9px;bottom:9px;padding:5px 8px;font-size:.5rem;letter-spacing:.12em}
   .hero__title{font-size:clamp(1.45rem,5.2vw,1.82rem);line-height:1.4}
   html[lang="en"] .hero__title{font-size:clamp(1.3rem,4.7vw,1.66rem)}
   html[lang="ja"] .hero__title{font-size:clamp(1.34rem,4.9vw,1.72rem)}
