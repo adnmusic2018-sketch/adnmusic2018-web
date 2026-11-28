@@ -421,6 +421,19 @@
     pfFromHash();
   }
 
+  /* ---------- open kakao float: hide where the same link is already on screen ---------- */
+  var fab = document.querySelector('.kakaofab');
+  if (fab && 'IntersectionObserver' in window) {
+    var zones = [document.getElementById('contact'), document.querySelector('.foot')].filter(Boolean);
+    var seen = 0;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { en.target.__fabIn = en.isIntersecting; });
+      seen = zones.filter(function (z) { return z.__fabIn; }).length;
+      fab.classList.toggle('is-off', seen > 0);
+    }, { threshold: 0 });
+    zones.forEach(function (z) { io.observe(z); });
+  }
+
   /* ---------- anchor offset for fixed header ---------- */
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href^="#"]');

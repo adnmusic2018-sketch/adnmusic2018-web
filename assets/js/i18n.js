@@ -139,6 +139,7 @@
     "contact.copied": "Copied ✓",
     "contact.channel": "Channel",
     "contact.kakao": "KakaoTalk Open Chat ↗",
+    "contact.kakaoCta": "KakaoTalk Open Chat",
 
     "form.name": "Name / Company",
     "form.contact": "Phone or email",
@@ -307,7 +308,8 @@
     "contact.copy": "コピー",
     "contact.copied": "コピーしました ✓",
     "contact.channel": "チャンネル",
-    "contact.kakao": "カカオトーク オープンチャット ↗",
+    "contact.kakao": "カカオトーク相談 ↗",
+    "contact.kakaoCta": "カカオトーク相談",
 
     "form.name": "お名前 / 所属",
     "form.contact": "連絡先またはメール",
