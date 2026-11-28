@@ -625,9 +625,9 @@ i,em{font-style:normal}
 .field--full{grid-column:1/-1}
 .field label{
   font-size:.6rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--mute);display:flex;align-items:baseline;gap:8px;
+  color:var(--dim);display:flex;align-items:baseline;gap:8px;
 }
-.field label .hint{text-transform:none;letter-spacing:0;font-size:.92em;font-weight:400;color:rgba(124,119,112,.9)}
+.field label .hint{text-transform:none;letter-spacing:0;font-size:.92em;font-weight:400;color:rgba(169,164,155,.85)}
 .field input,.field textarea,.field select{
   width:100%;background:transparent;border:0;border-bottom:1px solid rgba(242,239,233,.26);
   border-radius:0;color:var(--paper);font-family:var(--sans);
@@ -740,8 +740,10 @@ i,em{font-style:normal}
 @media (max-width:720px){
   html{font-size:15.5px}
   .hero__title{font-size:clamp(2rem,7.6vw,2.9rem)}
+  .hero__eyebrow{font-size:.55rem;letter-spacing:.14em;gap:8px}
   .hero__lead br{display:none}
   .hero__line{font-size:.62rem;letter-spacing:.13em}
+  .hero__badge{font-size:.55rem;letter-spacing:.07em;padding:6px 10px}
   .stats{gap:16px;width:100%}
   .stats li+li{padding-left:16px}
   .stats b{font-size:1.3rem}
@@ -754,9 +756,7 @@ i,em{font-style:normal}
   .work__c{text-align:left;font-size:.56rem;letter-spacing:.08em}
   .work__t{font-size:.82rem}
   .work__play{left:10px;bottom:10px;width:26px;height:26px;font-size:.5rem}
-  .index{gap:2px 0}
-  .index li:not(:last-child)::after{margin:0 8px}
-  .index a{font-size:.68rem}
+  .index{display:none}
 
   .rates__head{display:none}
   .rate{grid-template-columns:34px minmax(0,1fr);gap:6px 12px;padding:18px 0}
