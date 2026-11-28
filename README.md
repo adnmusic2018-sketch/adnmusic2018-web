@@ -17,7 +17,7 @@ assets/img/             이미지 (WebP), OG 이미지, 파비콘
 ## 수정 방법
 
 - 문구: `assets/js/i18n.js`의 `EN`, `JA` 사전과 `index.html`의 한국어 원문을 함께 고칩니다.
-- 단가·연락처: `index.html`의 `#price`, `#contact` 부분과 `assets/js/i18n.js` 사전을 함께 고칩니다.
+- 단가·연락처: `index.html`의 `#rate`, `#contact` 부분과 `assets/js/i18n.js` 사전을 함께 고칩니다.
 - 이미지: `assets/img/`의 WebP 파일을 같은 파일명으로 교체하면 됩니다.
 
 ## 도메인 연결 (adnmusic2018.com)

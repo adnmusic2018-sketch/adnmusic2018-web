@@ -29,10 +29,12 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=6">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=7">
 <script>document.documentElement.classList.add('js');</script>
 
 <script type="application/ld+json">
@@ -96,8 +98,8 @@
   <div class="head__in">
     <a class="brand" href="#top" aria-label="ADN MUSIC STUDIO">
       <span class="brand__mark" aria-hidden="true">
-        <svg viewBox="0 0 28 28" width="26" height="26" fill="none" aria-hidden="true">
-          <path d="M2 18.5c3.2 0 3.2-9 6.4-9s3.2 9 6.4 9 3.2-9 6.4-9 3.2 9 4.8 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <svg viewBox="0 0 30 20" width="30" height="20" fill="none" aria-hidden="true">
+          <path d="M1 10h3.2l2.1-6.4L9.6 16l2.6-9.2 2.4 6.2 1.9-3.4 1.5 2.4H30" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </span>
       <span class="brand__txt">
@@ -109,7 +111,7 @@
     <nav class="nav" id="nav" aria-label="Main menu">
       <a href="#work" data-i18n="nav.work">작업물</a>
       <a href="#service" data-i18n="nav.service">서비스</a>
-      <a href="#price" data-i18n="nav.rate">단가</a>
+      <a href="#rate" data-i18n="nav.rate">단가</a>
       <a href="#studio" data-i18n="nav.studio">스튜디오</a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
       <a class="nav__cta" href="#contact" data-i18n="nav.cta">프로젝트 문의</a>
@@ -117,9 +119,9 @@
 
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-lang="ko" class="is-active">KR</button>
-      <i aria-hidden="true">/</i>
+      <i aria-hidden="true">·</i>
       <button type="button" data-lang="en">EN</button>
-      <i aria-hidden="true">/</i>
+      <i aria-hidden="true">·</i>
       <button type="button" data-lang="ja">JP</button>
     </div>
 
@@ -131,73 +133,108 @@
 
 <main id="main">
 
-  <!-- HERO -->
+  <!-- ============ HERO ============ -->
   <section class="hero" id="top">
     <div class="hero__bg" aria-hidden="true">
-      <img src="assets/img/light-beam.webp" alt="" width="1456" height="816" fetchpriority="high" decoding="async">
+      <img src="assets/img/hero-mosaic.webp" alt="" width="1196" height="696" fetchpriority="high" decoding="async">
     </div>
+    <span class="grain" aria-hidden="true"></span>
 
     <div class="hero__in wrap">
-      <p class="eyebrow">
+      <p class="hero__eyebrow">
         <span>ADN Music Studio</span>
-        <span class="dot"></span>
+        <span class="sep" aria-hidden="true"></span>
         <span data-i18n="hero.est">Since 2018</span>
-        <span class="dot"></span>
+        <span class="sep" aria-hidden="true"></span>
         <span data-i18n="hero.loc">Guri, Korea</span>
       </p>
 
-      <h1 class="hero__title" data-i18n="hero.title">음악의 시작부터<br>마무리까지.</h1>
+      <div class="hero__main">
+        <div class="hero__copy">
+          <h1 class="hero__title" data-i18n="hero.title">음악의 시작부터<br>마무리까지.</h1>
+          <p class="hero__line" data-i18n="hero.line">Composition · Arrangement · Recording · Mixing · Mastering</p>
+          <p class="hero__lead" data-i18n="hero.lead">
+            작곡과 편곡, 녹음과 보컬 튠, 믹싱과 마스터링까지.<br>
+            곡마다 맞는 방향을 처음부터 끝까지 한 팀이 설계합니다.
+          </p>
+          <div class="hero__acts">
+            <a class="btn btn--solid" href="#contact"><span data-i18n="hero.cta">프로젝트 문의</span><span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn btn--line" href="#work" data-i18n="hero.cta2">대표 작업물</a>
+          </div>
+        </div>
 
-      <p class="hero__en" data-i18n="hero.line">Composition · Arrangement · Recording · Mixing · Mastering</p>
-
-      <p class="hero__lead" data-i18n="hero.lead">
-        작곡과 편곡, 녹음과 보컬 튠, 믹싱과 마스터링까지.<br>
-        곡마다 맞는 방향을 처음부터 끝까지 한 팀이 설계합니다.
-      </p>
-
-      <div class="hero__acts">
-        <a class="btn btn--solid" href="#contact"><span data-i18n="hero.cta">프로젝트 문의</span><span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn btn--ghost" href="#work" data-i18n="hero.cta2">대표 작업물</a>
+        <aside class="recent">
+          <p class="recent__label" data-i18n="hero.recent">최근 작업</p>
+          <ul class="recent__list">
+            <li>
+              <a class="recent__item" href="https://www.melon.com/album/detail.htm?albumId=13716867" target="_blank" rel="noopener">
+                <img src="assets/img/work-samuelito.webp" alt="" width="96" height="96" loading="eager" decoding="async">
+                <span class="recent__txt"><b>Samuel — SAMUELITO</b><em>Record · Record direct</em></span>
+              </a>
+            </li>
+            <li>
+              <a class="recent__item" href="https://www.youtube.com/watch?v=M8cKWYYd25A" target="_blank" rel="noopener">
+                <img src="assets/img/work-siseon.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
+                <span class="recent__txt"><b>Chil Label — 시선</b><em>A to Z</em></span>
+              </a>
+            </li>
+            <li>
+              <a class="recent__item" href="https://www.melon.com/album/detail.htm?albumId=12830601" target="_blank" rel="noopener">
+                <img src="assets/img/work-keepgoing.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
+                <span class="recent__txt"><b>Woogon — Keep Going</b><em>Mix · Mastering</em></span>
+              </a>
+            </li>
+          </ul>
+        </aside>
       </div>
-    </div>
 
-    <div class="hero__foot wrap">
-      <ul class="stats">
-        <li><b data-count="8">8</b><span data-i18n="stats.years">Years</span></li>
-        <li><b data-count="3">3</b><span data-i18n="stats.producers">Producers</span></li>
-        <li><b data-count="100">100</b><span data-i18n="stats.tracks">Tracks a year</span></li>
-      </ul>
-      <p class="hero__credits">
-        <span data-i18n="hero.creditsLabel">Selected credits</span>
-        <em>Samuel · Woogon · Chil Label · HYNN</em>
-      </p>
+      <div class="hero__foot">
+        <ul class="stats">
+          <li><b data-count="8">8</b><span data-i18n="stats.years">Years</span></li>
+          <li><b data-count="3">3</b><span data-i18n="stats.producers">Producers</span></li>
+          <li><b data-count="100">100</b><span data-i18n="stats.tracks">Tracks a year</span></li>
+        </ul>
+        <p class="hero__credits">
+          <span data-i18n="hero.creditsLabel">Selected credits</span>
+          <em>Samuel · Woogon · Chil Label · HYNN</em>
+        </p>
+      </div>
     </div>
   </section>
 
-  <!-- WORK -->
+  <!-- ============ 01 WORK ============ -->
   <section class="sec sec--work" id="work">
     <div class="wrap">
-      <div class="sechead reveal">
-        <p class="eyebrow">01 — <span data-i18n="work.eyebrow">Selected Work</span></p>
-        <div class="sechead__row">
+      <div class="shead reveal">
+        <p class="label"><span class="label__n">01</span><span data-i18n="work.eyebrow">Selected Work</span></p>
+        <div class="shead__row">
           <h2 class="h2" data-i18n="work.h2">대표 작업물</h2>
-          <p class="sechead__txt" data-i18n="work.txt">앨범과 라이브, 광고 음악까지. ADN 뮤직이 함께한 작업입니다.</p>
+          <p class="shead__txt" data-i18n="work.txt">앨범과 라이브, 광고 음악까지. ADN 뮤직이 함께한 작업입니다.</p>
         </div>
       </div>
+
+      <ol class="index reveal">
+        <li><a href="https://www.melon.com/album/detail.htm?albumId=13716867" target="_blank" rel="noopener"><i>01</i> Samuel — SAMUELITO</a></li>
+        <li><a href="https://www.youtube.com/watch?v=jYNMpLOoKsg" target="_blank" rel="noopener"><i>02</i> Samuel — Rockstar</a></li>
+        <li><a href="https://www.melon.com/album/detail.htm?albumId=11469003" target="_blank" rel="noopener"><i>03</i> Samuel — Now</a></li>
+        <li><a href="https://www.melon.com/album/detail.htm?albumId=12830601" target="_blank" rel="noopener"><i>04</i> Woogon — Keep Going</a></li>
+        <li><a href="https://www.youtube.com/watch?v=M8cKWYYd25A" target="_blank" rel="noopener"><i>05</i> Chil Label — 시선</a></li>
+        <li><a href="https://www.youtube.com/watch?v=N7chdnPdL50" target="_blank" rel="noopener"><i>06</i> Chil Live — HYNN</a></li>
+      </ol>
 
       <div class="works">
         <a class="work reveal" href="https://www.melon.com/album/detail.htm?albumId=13716867" target="_blank" rel="noopener">
           <span class="work__media"><img src="assets/img/work-samuelito.webp" alt="Samuel — SAMUELITO album cover" width="600" height="600" loading="lazy" decoding="async"></span>
           <span class="work__meta">
-            <span class="work__t">Samuel — SAMUELITO</span>
+            <span class="work__t"><i>01</i>Samuel — SAMUELITO</span>
             <span class="work__c">Record · Record Direct <i aria-hidden="true">↗</i></span>
           </span>
         </a>
 
         <a class="work reveal" href="https://www.youtube.com/watch?v=jYNMpLOoKsg" target="_blank" rel="noopener">
-          <span class="work__media"><img src="assets/img/work-rockstar.webp" alt="Samuel — Rockstar" width="1280" height="720" loading="lazy" decoding="async"></span>
+          <span class="work__media"><img src="assets/img/work-rockstar.webp" alt="Samuel — Rockstar" width="1280" height="720" loading="lazy" decoding="async"><span class="work__play" aria-hidden="true">▶</span></span>
           <span class="work__meta">
-            <span class="work__t">Samuel — Rockstar</span>
+            <span class="work__t"><i>02</i>Samuel — Rockstar</span>
             <span class="work__c">Record · Record Direct <i aria-hidden="true">↗</i></span>
           </span>
         </a>
@@ -205,7 +242,7 @@
         <a class="work reveal" href="https://www.melon.com/album/detail.htm?albumId=11469003" target="_blank" rel="noopener">
           <span class="work__media"><img src="assets/img/work-now.webp" alt="Samuel — Now" width="1000" height="1000" loading="lazy" decoding="async"></span>
           <span class="work__meta">
-            <span class="work__t">Samuel — Now</span>
+            <span class="work__t"><i>03</i>Samuel — Now</span>
             <span class="work__c">Record · Record Direct <i aria-hidden="true">↗</i></span>
           </span>
         </a>
@@ -213,23 +250,23 @@
         <a class="work reveal" href="https://www.melon.com/album/detail.htm?albumId=12830601" target="_blank" rel="noopener">
           <span class="work__media"><img src="assets/img/work-keepgoing.webp" alt="Woogon — Keep Going" width="1000" height="1000" loading="lazy" decoding="async"></span>
           <span class="work__meta">
-            <span class="work__t">Woogon — Keep Going</span>
+            <span class="work__t"><i>04</i>Woogon — Keep Going</span>
             <span class="work__c">Mix · Mastering <i aria-hidden="true">↗</i></span>
           </span>
         </a>
 
         <a class="work reveal" href="https://www.youtube.com/watch?v=M8cKWYYd25A" target="_blank" rel="noopener">
-          <span class="work__media"><img src="assets/img/work-siseon.webp" alt="Chil Label — 시선 feat. 초아" width="1280" height="720" loading="lazy" decoding="async"></span>
+          <span class="work__media"><img src="assets/img/work-siseon.webp" alt="Chil Label — 시선 feat. 초아" width="1280" height="720" loading="lazy" decoding="async"><span class="work__play" aria-hidden="true">▶</span></span>
           <span class="work__meta">
-            <span class="work__t">Chil Label — 시선 <span class="work__ft">feat. 초아</span></span>
+            <span class="work__t"><i>05</i>Chil Label — 시선 <span class="work__ft">feat. 초아</span></span>
             <span class="work__c">A to Z <i aria-hidden="true">↗</i></span>
           </span>
         </a>
 
         <a class="work reveal" href="https://www.youtube.com/watch?v=N7chdnPdL50" target="_blank" rel="noopener">
-          <span class="work__media"><img src="assets/img/work-hynn.webp" alt="Chil Live — HYNN" width="1280" height="720" loading="lazy" decoding="async"></span>
+          <span class="work__media"><img src="assets/img/work-hynn.webp" alt="Chil Live — HYNN" width="1280" height="720" loading="lazy" decoding="async"><span class="work__play" aria-hidden="true">▶</span></span>
           <span class="work__meta">
-            <span class="work__t">Chil Live — HYNN</span>
+            <span class="work__t"><i>06</i>Chil Live — HYNN</span>
             <span class="work__c">Live Record · Mixing · Mastering <i aria-hidden="true">↗</i></span>
           </span>
         </a>
@@ -237,98 +274,105 @@
     </div>
   </section>
 
-  <!-- SERVICE -->
+  <!-- ============ 02 SERVICE ============ -->
   <section class="sec sec--service" id="service">
     <div class="wrap">
-      <div class="sechead reveal">
-        <p class="eyebrow">02 — <span data-i18n="svc.eyebrow">Service</span></p>
-        <div class="sechead__row">
+      <div class="svcwrap">
+        <div class="svcside reveal">
+          <p class="label"><span class="label__n">02</span><span data-i18n="svc.eyebrow">Service</span></p>
           <h2 class="h2" data-i18n="svc.h2">음악의 전 과정을 맡습니다</h2>
-          <p class="sechead__txt" data-i18n="svc.txt">작곡, 편곡, 녹음, 보컬 튠, 믹싱, 마스터링까지. 한 자리에서 시작해 한 자리에서 끝냅니다.</p>
+          <p class="svcside__txt" data-i18n="svc.txt">작곡, 편곡, 녹음, 보컬 튠, 믹싱, 마스터링까지. 한 자리에서 시작해 한 자리에서 끝냅니다.</p>
+          <a class="linkline" href="#contact"><span data-i18n="nav.cta">프로젝트 문의</span><span aria-hidden="true">→</span></a>
         </div>
-      </div>
 
-      <div class="svcs">
-        <article class="svc reveal">
-          <span class="svc__no">01</span>
-          <div class="svc__body">
-            <h3 class="svc__name">Recording</h3>
-            <p class="svc__ko" data-i18n="svc.1.ko">녹음</p>
-            <p class="svc__desc" data-i18n="svc.1.desc">보컬과 악기 세션을 4시간 단위로 진행합니다. 엔지니어가 함께하며 톤과 레벨을 그 자리에서 잡습니다.</p>
-            <p class="svc__from" data-i18n="svc.1.from">1프로(4시간) <b>250,000원</b> · 엔지니어 포함</p>
-          </div>
-          <figure class="svc__media">
-            <img src="assets/img/mic-u87.webp" alt="Neumann U87 Ai in the vocal booth" width="1122" height="1402" loading="lazy" decoding="async">
-          </figure>
-        </article>
+        <div class="svcs">
+          <article class="svc reveal">
+            <div class="svc__body">
+              <div class="svc__head">
+                <span class="svc__no">01</span>
+                <h3 class="svc__name">Recording</h3>
+                <span class="svc__ko" data-i18n="svc.1.ko">녹음</span>
+              </div>
+              <p class="svc__desc" data-i18n="svc.1.desc">보컬과 악기 세션을 4시간 단위로 진행합니다. 엔지니어가 함께하며 톤과 레벨을 그 자리에서 잡습니다.</p>
+              <p class="svc__from" data-i18n="svc.1.from">1프로(4시간) <b>250,000원</b> · 엔지니어 포함</p>
+            </div>
+            <figure class="svc__media"><img src="assets/img/mic-u87.webp" alt="Neumann U87 Ai in the vocal booth" width="1122" height="1402" loading="lazy" decoding="async"></figure>
+          </article>
 
-        <article class="svc reveal">
-          <span class="svc__no">02</span>
-          <div class="svc__body">
-            <h3 class="svc__name">Production</h3>
-            <p class="svc__ko" data-i18n="svc.2.ko">작곡 · 편곡</p>
-            <p class="svc__desc" data-i18n="svc.2.desc">멜로디와 편곡, 악기 구성까지 곡의 뼈대를 세웁니다. 레퍼런스를 기준으로 방향을 먼저 맞춘 뒤 들어갑니다.</p>
-            <p class="svc__from" data-i18n="svc.2.from">최소 <b>800,000원~</b> · 악기 구성별 상이</p>
-          </div>
-          <figure class="svc__media">
-            <img src="assets/img/studio-wide.webp" alt="ADN Music Studio control room" width="1672" height="941" loading="lazy" decoding="async">
-          </figure>
-        </article>
+          <article class="svc reveal">
+            <div class="svc__body">
+              <div class="svc__head">
+                <span class="svc__no">02</span>
+                <h3 class="svc__name">Production</h3>
+                <span class="svc__ko" data-i18n="svc.2.ko">작곡 · 편곡</span>
+              </div>
+              <p class="svc__desc" data-i18n="svc.2.desc">멜로디와 편곡, 악기 구성까지 곡의 뼈대를 세웁니다. 레퍼런스를 기준으로 방향을 먼저 맞춘 뒤 들어갑니다.</p>
+              <p class="svc__from" data-i18n="svc.2.from">최소 <b>800,000원~</b> · 악기 구성별 상이</p>
+            </div>
+            <figure class="svc__media"><img src="assets/img/studio-wide.webp" alt="ADN Music Studio control room" width="1672" height="941" loading="lazy" decoding="async"></figure>
+          </article>
 
-        <article class="svc reveal">
-          <span class="svc__no">03</span>
-          <div class="svc__body">
-            <h3 class="svc__name">Mixing</h3>
-            <p class="svc__ko" data-i18n="svc.3.ko">믹싱</p>
-            <p class="svc__desc" data-i18n="svc.3.desc">같은 소스도 다루는 방식에 따라 결과는 달라집니다. 곡마다 가장 잘 맞는 질감과 밸런스를 설계합니다.</p>
-            <p class="svc__from" data-i18n="svc.3.from">기본 20트랙 <b>250,000원</b> · 수정 10회 포함</p>
-          </div>
-          <figure class="svc__media">
-            <img src="assets/img/rack-outboard.webp" alt="SSL G-Bus Compressor, Tube-Tech CL1B and Neve 1073 DPA outboard rack" width="1122" height="1402" loading="lazy" decoding="async">
-          </figure>
-        </article>
+          <article class="svc reveal">
+            <div class="svc__body">
+              <div class="svc__head">
+                <span class="svc__no">03</span>
+                <h3 class="svc__name">Mixing</h3>
+                <span class="svc__ko" data-i18n="svc.3.ko">믹싱</span>
+              </div>
+              <p class="svc__desc" data-i18n="svc.3.desc">같은 소스도 다루는 방식에 따라 결과는 달라집니다. 곡마다 가장 잘 맞는 질감과 밸런스를 설계합니다.</p>
+              <p class="svc__from" data-i18n="svc.3.from">기본 20트랙 <b>250,000원</b> · 수정 10회 포함</p>
+            </div>
+            <figure class="svc__media"><img src="assets/img/rack-outboard.webp" alt="SSL G-Bus Compressor, Tube-Tech CL1B and Neve 1073 DPA outboard rack" width="1122" height="1402" loading="lazy" decoding="async"></figure>
+          </article>
 
-        <article class="svc reveal">
-          <span class="svc__no">04</span>
-          <div class="svc__body">
-            <h3 class="svc__name">Mastering</h3>
-            <p class="svc__ko" data-i18n="svc.4.ko">마스터링</p>
-            <p class="svc__desc" data-i18n="svc.4.desc">최종 음압과 밸런스를 정리해 어떤 환경에서도 안정적으로 전달될 수 있게 마무리합니다.</p>
-            <p class="svc__from" data-i18n="svc.4.from"><b>100,000원</b> · Inst 마스터링 포함 · 수정 무제한</p>
-          </div>
-          <figure class="svc__media">
-            <img src="assets/img/rack-interface.webp" alt="Avid Pro Tools Carbon and Apogee Symphony interface rack" width="1122" height="1402" loading="lazy" decoding="async">
-          </figure>
-        </article>
+          <article class="svc reveal">
+            <div class="svc__body">
+              <div class="svc__head">
+                <span class="svc__no">04</span>
+                <h3 class="svc__name">Mastering</h3>
+                <span class="svc__ko" data-i18n="svc.4.ko">마스터링</span>
+              </div>
+              <p class="svc__desc" data-i18n="svc.4.desc">최종 음압과 밸런스를 정리해 어떤 환경에서도 안정적으로 전달될 수 있게 마무리합니다.</p>
+              <p class="svc__from" data-i18n="svc.4.from"><b>100,000원</b> · Inst 마스터링 포함 · 수정 무제한</p>
+            </div>
+            <figure class="svc__media"><img src="assets/img/rack-interface.webp" alt="Avid Pro Tools Carbon and Apogee Symphony interface rack" width="1122" height="1402" loading="lazy" decoding="async"></figure>
+          </article>
 
-        <article class="svc reveal">
-          <span class="svc__no">05</span>
-          <div class="svc__body">
-            <h3 class="svc__name">Audio for Video</h3>
-            <p class="svc__ko" data-i18n="svc.5.ko">광고 · 영상 음원</p>
-            <p class="svc__desc" data-i18n="svc.5.desc">광고, 브랜드, 프로모션 영상에 맞춰 흐름과 분위기에 어울리는 음원을 정리합니다. 영상 제작과의 연결도 가능합니다.</p>
-            <p class="svc__from" data-i18n="svc.5.from">작업 범위에 따라 <b>견적</b></p>
-          </div>
-          <figure class="svc__media svc__media--mark">
-            <span class="mark" aria-hidden="true">A/V</span>
-          </figure>
-        </article>
+          <article class="svc reveal">
+            <div class="svc__body">
+              <div class="svc__head">
+                <span class="svc__no">05</span>
+                <h3 class="svc__name">Audio for Video</h3>
+                <span class="svc__ko" data-i18n="svc.5.ko">광고 · 영상 음원</span>
+              </div>
+              <p class="svc__desc" data-i18n="svc.5.desc">광고, 브랜드, 프로모션 영상에 맞춰 흐름과 분위기에 어울리는 음원을 정리합니다. 영상 제작과의 연결도 가능합니다.</p>
+              <p class="svc__from" data-i18n="svc.5.from">작업 범위에 따라 <b>견적</b></p>
+            </div>
+            <figure class="svc__media"><img src="assets/img/light-beam.webp" alt="Light beam in the studio" width="1456" height="816" loading="lazy" decoding="async"></figure>
+          </article>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- PRICE -->
-  <section class="sec sec--price" id="price">
+  <!-- ============ 03 RATE ============ -->
+  <section class="sec sec--rate" id="rate">
     <div class="wrap">
-      <div class="sechead reveal">
-        <p class="eyebrow">03 — <span data-i18n="rate.eyebrow">Rate</span></p>
-        <div class="sechead__row">
+      <div class="shead reveal">
+        <p class="label"><span class="label__n">03</span><span data-i18n="rate.eyebrow">Rate</span></p>
+        <div class="shead__row">
           <h2 class="h2" data-i18n="rate.h2">스튜디오 단가</h2>
-          <p class="sechead__txt" data-i18n="rate.txt">곡의 상태와 작업 범위에 따라 조정될 수 있습니다. 파일과 함께 문의 주시면 정확한 견적과 일정을 안내드립니다.</p>
+          <p class="shead__txt" data-i18n="rate.txt">곡의 상태와 작업 범위에 따라 조정될 수 있습니다. 파일과 함께 문의 주시면 정확한 견적과 일정을 안내드립니다.</p>
         </div>
       </div>
 
       <ul class="rates">
+        <li class="rates__head" aria-hidden="true">
+          <span>No.</span>
+          <span data-i18n="rate.th.service">서비스</span>
+          <span data-i18n="rate.th.scope">범위</span>
+          <span data-i18n="rate.th.price">금액</span>
+        </li>
         <li class="rate reveal">
           <span class="rate__n">01</span>
           <span class="rate__name">Recording<span data-i18n="rate.1.ko">레코딩</span></span>
@@ -367,99 +411,100 @@
         </li>
       </ul>
 
-      <p class="rates__note reveal" data-i18n="rate.note">
-        표기 금액은 기본 단가입니다. 트랙 수, 악기 구성, 일정에 따라 조정되며 최종 금액은 문의 후 확정됩니다.
-      </p>
+      <div class="rates__foot reveal">
+        <p class="rates__note" data-i18n="rate.note">
+          표기 금액은 기본 단가입니다. 트랙 수, 악기 구성, 일정에 따라 조정되며 최종 금액은 문의 후 확정됩니다.
+        </p>
+        <a class="rates__cta" href="#contact"><span data-i18n="nav.cta">프로젝트 문의</span><span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="sec sec--about" id="about">
+  <!-- ============ 04 STUDIO ============ -->
+  <section class="sec sec--studio" id="studio">
     <div class="wrap">
-      <div class="sechead reveal">
-        <p class="eyebrow">04 — <span data-i18n="about.eyebrow">Studio</span></p>
-        <div class="sechead__row">
+      <div class="shead reveal">
+        <p class="label"><span class="label__n">04</span><span data-i18n="about.eyebrow">Studio</span></p>
+        <div class="shead__row">
           <h2 class="h2" data-i18n="about.h2">8년, 3명의 프로듀서,<br>연 100곡.</h2>
-          <p class="sechead__txt" data-i18n="about.txt">
+          <p class="shead__txt" data-i18n="about.txt">
             지난 8년간 꾸준히 음악 작업을 이어오며 다양한 프로젝트를 진행해 왔습니다.
             3인의 프로듀서가 각자의 전문성을 바탕으로 함께 운영하고, 해마다 100곡이 넘는 작업을 곡마다 맞는 방향으로 이어갑니다.
           </p>
         </div>
       </div>
 
-      <div class="notes">
-        <div class="note reveal">
+      <ul class="notes reveal">
+        <li class="note">
           <span class="note__no">01</span>
           <h3>Experience</h3>
           <p data-i18n="about.n1">8년간 쌓인 판단. 장르가 달라도 통하는 기준이 있습니다.</p>
-        </div>
-        <div class="note reveal">
+        </li>
+        <li class="note">
           <span class="note__no">02</span>
           <h3>Team</h3>
           <p data-i18n="about.n2">3인의 프로듀서. 곡에 맞는 사람이 맡고, 서로 검수합니다.</p>
-        </div>
-        <div class="note reveal">
+        </li>
+        <li class="note">
           <span class="note__no">03</span>
           <h3>Works</h3>
           <p data-i18n="about.n3">연 100곡 이상. 편곡·녹음·믹싱·마스터링을 한 흐름으로.</p>
-        </div>
-        <div class="note reveal">
+        </li>
+        <li class="note">
           <span class="note__no">04</span>
           <h3>Process</h3>
           <p data-i18n="about.n4">처음부터 끝까지 한 팀이 설계합니다. 중간에 넘기지 않습니다.</p>
+        </li>
+      </ul>
+
+      <figure class="shot reveal">
+        <img src="assets/img/studio-wide.webp" alt="ADN Music Studio control room" width="1672" height="941" loading="lazy" decoding="async">
+        <figcaption><span>ADN Music Studio</span><span>Control Room · Guri</span></figcaption>
+      </figure>
+
+      <div class="gearblock reveal">
+        <div class="gearblock__head">
+          <h3 class="gearblock__title" data-i18n="gear.h2">스튜디오 장비</h3>
+          <p class="gearblock__txt" data-i18n="gear.txt">녹음부터 마스터링까지 같은 자리에서 끝냅니다. 실제 작업에 쓰는 장비입니다.</p>
         </div>
+        <dl class="gear">
+          <div class="gear__row">
+            <dt>Workstation</dt>
+            <dd>Mac Studio<span>Pro Tools · Logic Pro · Adobe CC</span></dd>
+          </div>
+          <div class="gear__row">
+            <dt>Interface &amp; Converter</dt>
+            <dd>Avid Pro Tools | Carbon<span>Apogee Symphony Mk II · Antelope Amari</span></dd>
+          </div>
+          <div class="gear__row">
+            <dt>Preamp &amp; Outboard</dt>
+            <dd>Neve 1073 DPA<span>Tube-Tech CL1B · SSL G-Bus Compressor</span></dd>
+          </div>
+          <div class="gear__row">
+            <dt>Microphone</dt>
+            <dd>Neumann U87 Ai</dd>
+          </div>
+          <div class="gear__row">
+            <dt>Monitor</dt>
+            <dd>Barefoot Footprint 01 ×4</dd>
+          </div>
+          <div class="gear__row">
+            <dt>Video</dt>
+            <dd>GoPro ×2<span data-i18n="gear.video">Aputure · Nanlite 조명</span></dd>
+          </div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <!-- EQUIPMENT -->
-  <section class="sec sec--gear" id="studio">
+  <!-- ============ 05 PROCESS ============ -->
+  <section class="sec sec--process">
     <div class="wrap">
-      <div class="sechead reveal">
-        <p class="eyebrow">05 — <span data-i18n="gear.eyebrow">Equipment</span></p>
-        <div class="sechead__row">
-          <h2 class="h2" data-i18n="gear.h2">스튜디오 장비</h2>
-          <p class="sechead__txt" data-i18n="gear.txt">녹음부터 마스터링까지 같은 자리에서 끝냅니다. 실제 작업에 쓰는 장비입니다.</p>
-        </div>
-      </div>
-
-      <dl class="gear">
-        <div class="gear__row reveal">
-          <dt>Workstation</dt>
-          <dd>Mac Studio<span>Pro Tools · Logic Pro · Adobe CC</span></dd>
-        </div>
-        <div class="gear__row reveal">
-          <dt>Interface &amp; Converter</dt>
-          <dd>Avid Pro Tools | Carbon<span>Apogee Symphony Mk II · Antelope Amari</span></dd>
-        </div>
-        <div class="gear__row reveal">
-          <dt>Preamp &amp; Outboard</dt>
-          <dd>Neve 1073 DPA<span>Tube-Tech CL1B · SSL G-Bus Compressor</span></dd>
-        </div>
-        <div class="gear__row reveal">
-          <dt>Microphone</dt>
-          <dd>Neumann U87 Ai</dd>
-        </div>
-        <div class="gear__row reveal">
-          <dt>Monitor</dt>
-          <dd>Barefoot Footprint 01 ×4</dd>
-        </div>
-        <div class="gear__row reveal">
-          <dt>Video</dt>
-          <dd>GoPro ×2<span data-i18n="gear.video">Aputure · Nanlite 조명</span></dd>
-        </div>
-      </dl>
-    </div>
-  </section>
-
-  <!-- GUIDE -->
-  <section class="sec sec--guide">
-    <div class="wrap">
-      <div class="sechead reveal">
-        <p class="eyebrow">06 — <span data-i18n="guide.eyebrow">Process</span></p>
-        <div class="sechead__row">
+      <div class="shead reveal">
+        <p class="label"><span class="label__n">05</span><span data-i18n="guide.eyebrow">Process</span></p>
+        <div class="shead__row">
           <h2 class="h2" data-i18n="guide.h2">문의 전에 세 가지만</h2>
-          <p class="sechead__txt" data-i18n="guide.txt">이 세 가지만 정리해 주시면 첫 답변이 훨씬 정확해집니다.</p>
+          <p class="shead__txt" data-i18n="guide.txt">이 세 가지만 정리해 주시면 첫 답변이 훨씬 정확해집니다.</p>
         </div>
       </div>
 
@@ -483,75 +528,79 @@
     </div>
   </section>
 
-  <!-- FAQ -->
+  <!-- ============ 06 FAQ ============ -->
   <section class="sec sec--faq" id="faq">
-    <div class="wrap wrap--narrow">
-      <div class="sechead reveal">
-        <p class="eyebrow">07 — <span data-i18n="faq.eyebrow">FAQ</span></p>
-        <h2 class="h2" data-i18n="faq.h2">자주 묻는 질문</h2>
-      </div>
+    <div class="wrap">
+      <div class="faqwrap">
+        <div class="faqside reveal">
+          <p class="label"><span class="label__n">06</span><span data-i18n="faq.eyebrow">FAQ</span></p>
+          <h2 class="h2" data-i18n="faq.h2">자주 묻는 질문</h2>
+          <p class="faqside__txt" data-i18n="faq.side">찾는 답이 없다면 메일로 물어보세요. 확인 후 안내드립니다.</p>
+          <a class="linkline" href="#contact"><span data-i18n="nav.faq2">문의</span><span aria-hidden="true">→</span></a>
+        </div>
 
-      <div class="faq">
-        <details class="faq__item reveal">
-          <summary><span data-i18n="faq.q1">문의할 때 어떤 내용을 함께 보내면 되나요?</span></summary>
-          <div class="faq__a"><p data-i18n="faq.a1">작업 내용, 희망 일정, 참고할 수 있는 레퍼런스 자료를 보내주시면 확인 후 프로젝트에 맞게 안내드립니다.</p></div>
-        </details>
-        <details class="faq__item reveal">
-          <summary><span data-i18n="faq.q2">수정은 어떻게 진행되나요?</span></summary>
-          <div class="faq__a"><p data-i18n="faq.a2">믹싱은 기본 10회 수정이 포함되어 있고, 초과 시 회당 50,000원이 추가됩니다. 마스터링은 수정 무제한입니다. 작·편곡은 작업 범위에 따라 진행 방식이 달라 문의 시 함께 안내드립니다.</p></div>
-        </details>
-        <details class="faq__item reveal">
-          <summary><span data-i18n="faq.q3">어떤 파일이 필요한가요?</span></summary>
-          <div class="faq__a"><p data-i18n="faq.a3">멀티트랙(또는 스템) WAV 파일과 곡의 기준이 될 레퍼런스, 작업 요청 사항을 정리해 주시면 됩니다. 트랙 수를 먼저 확인한 뒤 정확한 작업 범위를 안내드립니다.</p></div>
-        </details>
-        <details class="faq__item reveal">
-          <summary><span data-i18n="faq.q4">작업 기간은 어떻게 되나요?</span></summary>
-          <div class="faq__a"><p data-i18n="faq.a4">곡 수와 트랙 수, 믹싱·마스터링 단계에 따라 달라집니다. 마감일이 정해져 있다면 문의 시 함께 알려주세요. 가능한 일정으로 조율해 드립니다.</p></div>
-        </details>
-        <details class="faq__item reveal">
-          <summary><span data-i18n="faq.q5">AI로 만든 곡도 작업할 수 있나요?</span></summary>
-          <div class="faq__a"><p data-i18n="faq.a5">가능합니다. AI 생성곡 리트래킹은 400,000원부터, AI 곡 마스터링은 곡당 20,000원입니다. 보컬과 악기 구성에 따라 트랙 수가 달라져 정확한 금액은 문의로 안내드립니다.</p></div>
-        </details>
-        <details class="faq__item reveal">
-          <summary><span data-i18n="faq.q6">영상 음원 편집도 가능한가요?</span></summary>
-          <div class="faq__a"><p data-i18n="faq.a6">가능합니다. 광고·브랜드·프로모션 영상에 맞춰 음원을 정리하고, 필요하면 영상 제작(커튼콜 스튜디오)까지 연결해 드립니다.</p></div>
-        </details>
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary><span data-i18n="faq.q1">문의할 때 어떤 내용을 함께 보내면 되나요?</span></summary>
+            <div class="faq__a"><p data-i18n="faq.a1">작업 내용, 희망 일정, 참고할 수 있는 레퍼런스 자료를 보내주시면 확인 후 프로젝트에 맞게 안내드립니다.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span data-i18n="faq.q2">수정은 어떻게 진행되나요?</span></summary>
+            <div class="faq__a"><p data-i18n="faq.a2">믹싱은 기본 10회 수정이 포함되어 있고, 초과 시 회당 50,000원이 추가됩니다. 마스터링은 수정 무제한입니다. 작·편곡은 작업 범위에 따라 진행 방식이 달라 문의 시 함께 안내드립니다.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span data-i18n="faq.q3">어떤 파일이 필요한가요?</span></summary>
+            <div class="faq__a"><p data-i18n="faq.a3">멀티트랙(또는 스템) WAV 파일과 곡의 기준이 될 레퍼런스, 작업 요청 사항을 정리해 주시면 됩니다. 트랙 수를 먼저 확인한 뒤 정확한 작업 범위를 안내드립니다.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span data-i18n="faq.q4">작업 기간은 어떻게 되나요?</span></summary>
+            <div class="faq__a"><p data-i18n="faq.a4">곡 수와 트랙 수, 믹싱·마스터링 단계에 따라 달라집니다. 마감일이 정해져 있다면 문의 시 함께 알려주세요. 가능한 일정으로 조율해 드립니다.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span data-i18n="faq.q5">AI로 만든 곡도 작업할 수 있나요?</span></summary>
+            <div class="faq__a"><p data-i18n="faq.a5">가능합니다. AI 생성곡 리트래킹은 400,000원부터, AI 곡 마스터링은 곡당 20,000원입니다. 보컬과 악기 구성에 따라 트랙 수가 달라져 정확한 금액은 문의로 안내드립니다.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary><span data-i18n="faq.q6">영상 음원 편집도 가능한가요?</span></summary>
+            <div class="faq__a"><p data-i18n="faq.a6">가능합니다. 광고·브랜드·프로모션 영상에 맞춰 음원을 정리하고, 필요하면 영상 제작(커튼콜 스튜디오)까지 연결해 드립니다.</p></div>
+          </details>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
+  <!-- ============ 07 CONTACT ============ -->
   <section class="sec sec--contact" id="contact">
-    <div class="contact__bg" aria-hidden="true"><img src="assets/img/light-beam.webp" alt="" width="1456" height="816" loading="lazy" decoding="async"></div>
+    <div class="contact__bg" aria-hidden="true"><img src="assets/img/hero-mosaic.webp" alt="" width="1196" height="696" loading="lazy" decoding="async"></div>
     <div class="wrap">
       <div class="cgrid">
-        <div class="cinfo">
-          <p class="eyebrow">08 — <span data-i18n="contact.eyebrow">Contact</span></p>
+        <div class="cinfo reveal">
+          <p class="label"><span class="label__n">07</span><span data-i18n="contact.eyebrow">Contact</span></p>
           <h2 class="h2" data-i18n="contact.h2">프로젝트 문의</h2>
           <p class="cinfo__lead" data-i18n="contact.lead">작업 내용과 일정, 레퍼런스 자료를 함께 보내주시면 확인 후 프로젝트에 맞는 방식으로 안내드립니다.</p>
 
-          <div class="contactline">
-            <span class="contactline__k">Email</span>
-            <span class="contactline__v">
-              <a href="mailto:adnmusic2018@gmail.com">adnmusic2018@gmail.com</a>
-              <button class="copy" id="copy" type="button" data-copy="adnmusic2018@gmail.com" data-i18n-aria="a11y.copy" data-i18n="contact.copy">복사</button>
-            </span>
+          <div class="mail">
+            <a href="mailto:adnmusic2018@gmail.com">adnmusic2018@gmail.com</a>
+            <button class="copy" id="copy" type="button" data-copy="adnmusic2018@gmail.com" data-i18n-aria="a11y.copy" data-i18n="contact.copy">복사</button>
           </div>
-          <div class="contactline">
-            <span class="contactline__k">Phone</span>
-            <span class="contactline__v"><a href="tel:+821062881778">010-6288-1778</a></span>
-          </div>
-          <div class="contactline">
-            <span class="contactline__k" data-i18n="contact.channel">Channel</span>
-            <span class="contactline__v">
-              <a href="https://open.kakao.com/o/ssiWPwki" target="_blank" rel="noopener" data-i18n="contact.kakao">카카오톡 오픈채팅 ↗</a>
-              <a href="https://www.instagram.com/adnmusic_official/" target="_blank" rel="noopener">Instagram ↗</a>
-              <a href="https://www.youtube.com/@ADNMusicOfficial8-9" target="_blank" rel="noopener">YouTube ↗</a>
-            </span>
-          </div>
+
+          <dl class="clines">
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+821062881778">010-6288-1778</a></dd>
+            </div>
+            <div>
+              <dt data-i18n="contact.channel">Channel</dt>
+              <dd class="clines__links">
+                <a href="https://open.kakao.com/o/ssiWPwki" target="_blank" rel="noopener" data-i18n="contact.kakao">카카오톡 오픈채팅 ↗</a>
+                <a href="https://www.instagram.com/adnmusic_official/" target="_blank" rel="noopener">Instagram ↗</a>
+                <a href="https://www.youtube.com/@ADNMusicOfficial8-9" target="_blank" rel="noopener">YouTube ↗</a>
+              </dd>
+            </div>
+          </dl>
         </div>
 
-        <form class="form" id="inquiry" novalidate>
+        <form class="form reveal" id="inquiry" novalidate>
           <div class="field">
             <label for="f-name" data-i18n="form.name">이름 / 소속</label>
             <input id="f-name" name="name" type="text" autocomplete="name" required>
@@ -579,7 +628,7 @@
           </div>
           <div class="field field--full">
             <label for="f-msg"><span data-i18n="form.msg">작업 내용</span> <span data-i18n="form.msgHint" class="hint">곡 수 · 트랙 수 · 레퍼런스</span></label>
-            <textarea id="f-msg" name="message" rows="4" required></textarea>
+            <textarea id="f-msg" name="message" rows="3" required></textarea>
           </div>
 
           <div class="form__foot">
@@ -604,7 +653,7 @@
       <nav class="foot__nav" aria-label="Footer menu">
         <a href="#work" data-i18n="nav.work">작업물</a>
         <a href="#service" data-i18n="nav.service">서비스</a>
-        <a href="#price" data-i18n="nav.rate">단가</a>
+        <a href="#rate" data-i18n="nav.rate">단가</a>
         <a href="#studio" data-i18n="nav.studio">스튜디오</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
         <a href="#contact" data-i18n="nav.faq2">문의</a>
@@ -626,7 +675,7 @@
   </div>
 </footer>
 
-<script src="assets/js/i18n.js?v=6" defer></script>
-<script src="assets/js/main.js?v=6" defer></script>
+<script src="assets/js/i18n.js?v=7" defer></script>
+<script src="assets/js/main.js?v=7" defer></script>
 </body>
 </html>

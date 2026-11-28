@@ -24,6 +24,7 @@
     "hero.cta": "Start a project",
     "hero.cta2": "Selected work",
     "hero.creditsLabel": "Selected credits",
+    "hero.recent": "Recent releases",
     "stats.years": "Years",
     "stats.producers": "Producers",
     "stats.tracks": "Tracks a year",
@@ -73,6 +74,9 @@
     "rate.6.spec": "Per track · mastering for AI-generated tracks",
     "rate.6.price": "<b>20,000</b> KRW",
     "rate.note": "Prices shown are base rates. They adjust with track count, instrumentation and schedule, and the final figure is confirmed after inquiry.",
+    "rate.th.service": "Service",
+    "rate.th.scope": "Scope",
+    "rate.th.price": "Price",
 
     "about.eyebrow": "Studio",
     "about.h2": "Eight years, three producers,<br>a hundred tracks a year.",
@@ -96,6 +100,7 @@
 
     "faq.eyebrow": "FAQ",
     "faq.h2": "Frequently asked",
+    "faq.side": "If your answer is not here, write to us. We will look and get back to you.",
     "faq.q1": "What should I send with an inquiry?",
     "faq.a1": "The work you have in mind, your preferred schedule and any reference material. We look at it and reply with what fits the project.",
     "faq.q2": "How do revisions work?",
@@ -169,6 +174,7 @@
     "hero.cta": "制作のご相談",
     "hero.cta2": "主な作品",
     "hero.creditsLabel": "主なクレジット",
+    "hero.recent": "最近の作品",
     "stats.years": "年",
     "stats.producers": "プロデューサー",
     "stats.tracks": "年間制作曲数",
@@ -218,6 +224,9 @@
     "rate.6.spec": "1曲単位 · AI生成トラック専用マスタリング",
     "rate.6.price": "<b>20,000</b>円",
     "rate.note": "表示価格は基本料金です。トラック数、楽器構成、日程により調整され、最終金額はご相談後に確定します。",
+    "rate.th.service": "サービス",
+    "rate.th.scope": "内容",
+    "rate.th.price": "料金",
 
     "about.eyebrow": "スタジオ",
     "about.h2": "8年、3人のプロデューサー、<br>年間100曲。",
@@ -241,6 +250,7 @@
 
     "faq.eyebrow": "FAQ",
     "faq.h2": "よくあるご質問",
+    "faq.side": "回答が見つからない場合はメールでお問い合わせください。確認のうえご案内します。",
     "faq.q1": "相談時には何を送ればいいですか？",
     "faq.a1": "作業内容、希望日程、参考にできるリファレンス資料をお送りください。確認後、プロジェクトに合わせてご案内します。",
     "faq.q2": "修正はどのように進みますか？",
