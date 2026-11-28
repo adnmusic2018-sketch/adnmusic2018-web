@@ -232,6 +232,11 @@ i,em{font-style:normal}
   flex:1;display:flex;flex-direction:column;
   padding-bottom:0;
 }
+.hero__in::before{
+  content:"";position:absolute;left:-6%;right:-10%;top:-4%;bottom:-2%;z-index:-1;
+  pointer-events:none;
+  background:radial-gradient(64% 58% at 26% 60%,rgba(8,8,10,.55) 0%,rgba(8,8,10,.34) 46%,rgba(8,8,10,0) 76%);
+}
 .hero__eyebrow{
   display:flex;align-items:center;gap:12px;flex-wrap:wrap;
   font-family:var(--latin);
