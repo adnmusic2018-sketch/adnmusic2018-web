@@ -352,6 +352,11 @@
   };
   var STORE = "adn-lang";
   var current = "ko";
+  var INIT_TITLE = document.title;
+  var INIT_DESC = (function () {
+    var m = document.querySelector('meta[name="description"]');
+    return m ? (m.getAttribute("content") || "") : "";
+  })();
   var originals = new Map();   // key -> { el, html / attr }
   var listeners = [];
 
@@ -414,9 +419,17 @@
     if (ogl) ogl.setAttribute("content", meta.ogLocale);
 
     if (lang === "ko") {
-      document.title = "ADN 뮤직스튜디오 | 작곡·편곡·믹싱·마스터링 · 에이디엔뮤직";
+      document.title = INIT_TITLE;
       var d = document.querySelector('meta[name="description"]');
-      if (d) d.setAttribute("content", "ADN 뮤직스튜디오(에이디엔뮤직) — 작곡·편곡·녹음·믹싱·마스터링과 AI 생성곡 리트래킹. 8년, 연 100곡 이상의 작업. 스튜디오 단가와 장비, 대표 작업물을 확인하세요.");
+      if (d) d.setAttribute("content", INIT_DESC);
+      var ogt0 = document.querySelector('meta[property="og:title"]');
+      if (ogt0) ogt0.setAttribute("content", INIT_TITLE);
+      var ogd0 = document.querySelector('meta[property="og:description"]');
+      if (ogd0) ogd0.setAttribute("content", INIT_DESC);
+      var twt0 = document.querySelector('meta[name="twitter:title"]');
+      if (twt0) twt0.setAttribute("content", INIT_TITLE);
+      var twd0 = document.querySelector('meta[name="twitter:description"]');
+      if (twd0) twd0.setAttribute("content", INIT_DESC);
     } else {
       applyMeta(dict);
     }
