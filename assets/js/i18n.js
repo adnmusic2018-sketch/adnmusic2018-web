@@ -33,6 +33,7 @@
     "work.h2": "Selected work",
     "work.txt": "Albums, live sessions and commercial music.",
 
+    "pf.clients": "Commercial & client work",
     "pf.txt": "Every release since 2018 — our own label, our artists and the sessions we played — filter to browse.",
     "pf.filterAria": "Filter work by role",
     "pf.total": "/ 97 releases",
@@ -200,6 +201,7 @@
     "work.h2": "主な作品",
     "work.txt": "アルバム、ライブ、広告音楽。",
 
+    "pf.clients": "広告・クライアント作品",
     "pf.txt": "2018年からこれまでの全リリース。レーベル・アーティスト・参加作品別に絞り込めます。",
     "pf.filterAria": "担当別に絞り込む",
     "pf.total": "/ 97作品",
