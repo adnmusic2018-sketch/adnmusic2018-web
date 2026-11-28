@@ -283,10 +283,10 @@ i,em{font-style:normal}
   transition:filter .8s var(--ease);
 }
 .svc:hover .svc__media img{filter:saturate(.8) brightness(.95)}
-.svc__media--mark{display:grid;place-items:center;background:var(--ink-3)}
+.svc__media--mark{display:grid;place-items:center;background:var(--ink-3);border:1px solid var(--line)}
 .mark{
   font-family:var(--latin);font-size:clamp(2.4rem,4vw,3.4rem);
-  letter-spacing:.06em;color:rgba(233,230,224,.22);
+  letter-spacing:.06em;color:rgba(233,230,224,.34);
 }
 
 /* ---------- rate ---------- */
@@ -509,6 +509,7 @@ i,em{font-style:normal}
   .foot__top{flex-direction:column;gap:24px}
   .foot__bottom{flex-direction:column;align-items:flex-start;gap:10px}
   .svc__media{aspect-ratio:4/3}
+  .svc__media--mark{aspect-ratio:16/6}
   .stats{gap:22px}
 }
 
