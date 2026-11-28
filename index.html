@@ -33,9 +33,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=19">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=20">
 <script>document.documentElement.classList.add('js');</script>
+<noscript><style>#rate[hidden]{display:block!important}</style></noscript>
 
 <script type="application/ld+json">
 {
@@ -151,7 +152,7 @@
 
       <div class="hero__main">
         <div class="hero__copy">
-          <h1 class="hero__title" data-i18n="hero.title">음악의 시작부터<br>마무리까지.</h1>
+          <h1 class="hero__title" data-i18n="hero.title">제 인생이 곧 음악이었습니다.<br>어떠한 작업도 앞으로의 인연을 생각합니다.</h1>
           <p class="hero__line" data-i18n="hero.line">Composition · Arrangement · Recording · Mixing · Mastering</p>
           <p class="hero__lead" data-i18n="hero.lead">
             작곡과 편곡, 녹음과 보컬 튠, 믹싱과 마스터링까지.<br>
@@ -197,22 +198,30 @@
         </ul>
         <p class="hero__credits">
           <span data-i18n="hero.creditsLabel">Selected credits</span>
-          <em>Samuel · Woogon · Chil Label · HYNN</em>
+          <em data-i18n="hero.cred1">Samuel — NOW 이후 앨범 · Record / Vocal Edit</em>
+          <em data-i18n="hero.cred2">Woogon · Chil Label · HYNN</em>
         </p>
       </div>
     </div>
   </section>
 
-  <!-- ============ CREDITS BAND ============ -->
-  <section class="credits" aria-label="Worked with">
-    <div class="wrap credits__in">
-      <p class="credits__label" data-i18n="credits.label">함께한 작업</p>
-      <ul class="credits__list">
-        <li><b>Samuel</b><span>NOW 이후 앨범</span><span>Record / Vocal Edit</span></li>
-        <li><b>Woogon</b><span>Mix · Mastering</span></li>
-        <li><b>Chil Label</b><span>A to Z</span></li>
-        <li><b>HYNN</b><span>Live record · Mixing</span></li>
-      </ul>
+  <!-- ============ QUOTE ============ -->
+  <section class="quote" aria-label="Music quote">
+    <div class="wrap quote__in">
+      <figure class="quote__fig">
+        <blockquote class="quote__body">
+          <span class="quote__mark" aria-hidden="true">“</span>
+          <p class="quote__en">Music can name the unnameable<br> and communicate the unknowable.</p>
+          <div class="quote__trs">
+            <p class="quote__tr"><span class="quote__lang">KR</span>음악은 이름 붙일 수 없는 것에 이름을 주고, 알 수 없는 것과 소통한다.</p>
+            <p class="quote__tr"><span class="quote__lang">JP</span>音楽は名づけようのないものに名を与え、知りえぬものと語り合う。</p>
+          </div>
+        </blockquote>
+        <figcaption class="quote__cite">
+          <span class="quote__dash" aria-hidden="true"></span>
+          Leonard Bernstein
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -365,13 +374,21 @@
             <figure class="svc__media"><img src="assets/img/light-beam.webp" alt="Light beam in the studio" width="1456" height="816" loading="lazy" decoding="async"></figure>
           </article>
         </div>
-        <p class="svcs__note" data-i18n="svc.note">표기 금액은 부가세 별도입니다.</p>
+        <div class="svcs__more">
+          <p class="svcs__note" data-i18n="svc.note">표기 금액은 부가세 별도입니다.</p>
+          <button class="btn btn--line svcs__ratebtn" type="button" data-rate-open aria-controls="rate" aria-expanded="false">
+            <span data-i18n="svc.rateOpen">스튜디오 단가표 보기</span><span class="arr" aria-hidden="true">↓</span>
+          </button>
+        </div>
     </div>
   </section>
 
-  <!-- ============ 03 RATE ============ -->
-  <section class="sec sec--rate" id="rate">
+  <!-- ============ 03 RATE (collapsed by default) ============ -->
+  <section class="sec sec--rate" id="rate" hidden>
     <div class="wrap">
+      <button class="rateclose" type="button" data-rate-close aria-label="단가표 닫기" data-i18n-aria="rate.closeAria">
+        <span data-i18n="rate.close">단가표 닫기</span><i aria-hidden="true">✕</i>
+      </button>
       <div class="shead reveal">
         <p class="label"><span class="label__n">03</span><span data-i18n="rate.eyebrow">Rate</span></p>
         <div class="shead__row">
@@ -429,7 +446,10 @@
         <p class="rates__note" data-i18n="rate.note">
           표기 금액은 부가세 별도 기준의 기본 단가입니다. 트랙 수, 악기 구성, 일정에 따라 조정되며 최종 금액은 문의 후 확정됩니다.
         </p>
-        <a class="rates__cta" href="#contact"><span data-i18n="nav.cta">프로젝트 문의</span><span aria-hidden="true">→</span></a>
+        <div class="rates__acts">
+          <a class="rates__cta" href="#contact"><span data-i18n="nav.cta">프로젝트 문의</span><span aria-hidden="true">→</span></a>
+          <button class="rates__close" type="button" data-rate-close data-i18n="rate.close">단가표 닫기</button>
+        </div>
       </div>
     </div>
   </section>
@@ -446,6 +466,14 @@
             3인의 프로듀서가 각자의 전문성을 바탕으로 함께 운영하고, 해마다 100곡이 넘는 작업을 곡마다 맞는 방향으로 이어갑니다.
           </p>
         </div>
+      </div>
+
+      <div class="credential reveal">
+        <span class="credential__k" data-i18n="about.credLabel">자격</span>
+        <p class="credential__t">
+          <b data-i18n="about.credTitle">음악심리상담사 자격 보유</b>
+          <span data-i18n="about.credDesc">보컬 디렉팅과 작업 상담에서 목소리와 감정을 읽는 기준으로 삼습니다.</span>
+        </p>
       </div>
 
       <ul class="notes reveal">
@@ -484,27 +512,59 @@
         <dl class="gear">
           <div class="gear__row">
             <dt>Workstation</dt>
-            <dd>Mac Studio<span>Pro Tools · Logic Pro · Adobe CC</span></dd>
+            <dd>
+              <ul class="gear__list">
+                <li>Mac Studio</li>
+              </ul>
+              <span>Pro Tools · Logic Pro · Adobe CC</span>
+            </dd>
           </div>
           <div class="gear__row">
-            <dt>Interface &amp; Converter</dt>
-            <dd>Avid Pro Tools | Carbon<span>Apogee Symphony Mk II · Antelope Amari</span></dd>
+            <dt>Converter / Interface</dt>
+            <dd>
+              <ul class="gear__list">
+                <li>Apogee Symphony Mk II 2x6 SE</li>
+                <li>Antelope Amari</li>
+                <li>Pro Tools | Carbon</li>
+              </ul>
+            </dd>
           </div>
           <div class="gear__row">
-            <dt>Preamp &amp; Outboard</dt>
-            <dd>Neve 1073 DPA<span>Tube-Tech CL1B · SSL G-Bus Compressor</span></dd>
+            <dt>Outboard</dt>
+            <dd>
+              <ul class="gear__list">
+                <li>Tube-Tech CL 1B Opto Compressor</li>
+                <li>Neve 1073 DPA</li>
+                <li>SSL G-Bus Comp</li>
+                <li>Softube Console 1 Mk2 Full Set</li>
+                <li>Kemper Profiling Amp</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="gear__row">
+            <dt>DSP &amp; Plugins</dt>
+            <dd>
+              <ul class="gear__list">
+                <li>UAD-2 Satellite Octo ×2</li>
+              </ul>
+              <span>UAD · Softube · Waves · FabFilter · iZotope etc.</span>
+            </dd>
           </div>
           <div class="gear__row">
             <dt>Microphone</dt>
-            <dd>Neumann U87 Ai</dd>
+            <dd>
+              <ul class="gear__list">
+                <li>Neumann U87 Ai</li>
+              </ul>
+            </dd>
           </div>
           <div class="gear__row">
-            <dt>Monitor</dt>
-            <dd>Barefoot Footprint 01 ×4</dd>
-          </div>
-          <div class="gear__row">
-            <dt>Video</dt>
-            <dd>GoPro ×2<span data-i18n="gear.video">Aputure · Nanlite 조명</span></dd>
+            <dt>Monitoring</dt>
+            <dd>
+              <ul class="gear__list">
+                <li>Barefoot Footprint 01 ×4</li>
+              </ul>
+            </dd>
           </div>
         </dl>
       </div>
@@ -689,7 +749,7 @@
   </div>
 </footer>
 
-<script src="assets/js/i18n.js?v=19" defer></script>
-<script src="assets/js/main.js?v=19" defer></script>
+<script src="assets/js/i18n.js?v=20" defer></script>
+<script src="assets/js/main.js?v=20" defer></script>
 </body>
 </html>
