@@ -257,7 +257,7 @@ i,em{font-style:normal}
   padding-bottom:clamp(26px,4vh,44px);
 }
 .hero__title{
-  font-size:clamp(1.95rem,3.35vw,3rem);
+  font-size:clamp(1.375rem,2.5vw,2.375rem);
   font-weight:700;
   line-height:1.26;
   letter-spacing:-.04em;
@@ -265,8 +265,8 @@ i,em{font-style:normal}
   margin-bottom:clamp(18px,2.2vw,26px);
   text-wrap:balance;
 }
-html[lang="en"] .hero__title{font-size:clamp(1.62rem,2.6vw,2.34rem);letter-spacing:-.03em}
-html[lang="ja"] .hero__title{font-size:clamp(1.72rem,2.82vw,2.54rem)}
+html[lang="en"] .hero__title{font-size:clamp(1.2rem,1.95vw,1.86rem);letter-spacing:-.03em}
+html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
 .hero__line{
   font-family:var(--latin);
   font-size:.7rem;font-weight:600;letter-spacing:.17em;text-transform:uppercase;
@@ -544,6 +544,7 @@ html[lang="ja"] .hero__title{font-size:clamp(1.72rem,2.82vw,2.54rem)}
 
 /* rate panel (hidden until opened) */
 .sec--rate[hidden]{display:none}
+#rate[hidden]{display:none!important}
 .sec--rate.is-open{animation:rateIn .5s var(--ease) both}
 @keyframes rateIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .sec--rate .wrap{position:relative}
@@ -856,7 +857,7 @@ html[lang="ja"] .hero__title{font-size:clamp(1.72rem,2.82vw,2.54rem)}
 
 @media (max-width:720px){
   html{font-size:15.5px}
-  .hero__title{font-size:clamp(2rem,7.6vw,2.9rem)}
+  .hero__title{font-size:clamp(1.5rem,5.4vw,2.1rem)}
   .hero__eyebrow{font-size:.55rem;letter-spacing:.14em;gap:8px}
   .hero__lead br{display:none}
   .hero__line{font-size:.62rem;letter-spacing:.13em}
@@ -867,9 +868,9 @@ html[lang="ja"] .hero__title{font-size:clamp(1.72rem,2.82vw,2.54rem)}
   .stats span{font-size:.52rem;letter-spacing:.14em}
 
   .works{gap:24px 12px}
-  .hero__title{font-size:clamp(1.55rem,6.1vw,2.05rem);line-height:1.42}
-  html[lang="en"] .hero__title{font-size:clamp(1.42rem,5.5vw,1.9rem)}
-  html[lang="ja"] .hero__title{font-size:clamp(1.46rem,5.7vw,1.96rem)}
+  .hero__title{font-size:clamp(1.45rem,5.2vw,1.82rem);line-height:1.4}
+  html[lang="en"] .hero__title{font-size:clamp(1.3rem,4.7vw,1.66rem)}
+  html[lang="ja"] .hero__title{font-size:clamp(1.34rem,4.9vw,1.72rem)}
   .quote{padding-block:clamp(46px,11vw,66px)}
   .quote__en br{display:none}
   .quote__tr{font-size:.77rem;gap:8px}
