@@ -163,6 +163,7 @@
     "biz.name": "Business",
     "biz.ceo": "CEO",
     "biz.reg": "Registration no.",
+    "biz.addr": "Address",
 
     "meta.title": "ADN Music Studio | Composition, Mixing & Mastering",
     "meta.desc": "ADN Music Studio — composition, arrangement, recording, mixing, mastering and AI track retracking. Eight years, 100+ tracks a year. Rates, equipment and selected credits."
@@ -329,6 +330,7 @@
     "biz.name": "商号",
     "biz.ceo": "代表",
     "biz.reg": "事業者登録番号",
+    "biz.addr": "住所",
 
     "meta.title": "ADN MUSIC STUDIO | 作曲・ミックス・マスタリング",
     "meta.desc": "ADN MUSIC STUDIO（ADN MUSIC／韓国）— 作曲・編曲・録音・ミックス・マスタリング、AI生成曲のリトラッキング。8年、年間100曲以上の制作。料金・機材・主な作品をご覧いただけます。"
