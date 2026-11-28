@@ -18,7 +18,7 @@
 
     "hero.est": "Since 2018",
     "hero.loc": "Guri, Korea",
-    "hero.title": "Music has been my whole life.<br>Every project is the start of a lasting connection.",
+    "hero.title": "Music that was my life,<br>work that stays as a bond.",
     "hero.line": "Composition · Arrangement · Recording · Mixing · Mastering",
     "hero.lead": "From composition to mixing and mastering — one team, start to finish.",
     "hero.cta": "Start a project",
@@ -176,7 +176,7 @@
 
     "hero.est": "2018年設立",
     "hero.loc": "韓国 九里",
-    "hero.title": "私の人生そのものが音楽でした。<br>すべての仕事に、これからのご縁を込めます。",
+    "hero.title": "人生だった音楽、<br>ご縁として残る仕事。",
     "hero.line": "作曲 · 編曲 · レコーディング · ミックス · マスタリング",
     "hero.lead": "作曲からミックス・マスタリングまで、ひとつのチームが最初から最後まで担当します。",
     "hero.cta": "制作のご相談",
