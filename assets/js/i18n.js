@@ -33,11 +33,11 @@
 
     "work.eyebrow": "Selected Work",
     "work.h2": "Selected work",
-    "work.txt": "Albums, live sessions and commercial music — records ADN Music has worked on.",
+    "work.txt": "Albums, live sessions and commercial music.",
 
     "svc.eyebrow": "Service",
     "svc.h2": "Every stage, in one room",
-    "svc.txt": "Composition, arrangement, recording, vocal tuning, mixing, mastering. It starts here and it ends here.",
+    "svc.txt": "Composition to mastering, one team to the end.",
     "svc.1.ko": "Vocals · Instruments",
     "svc.1.desc": "Vocals and instrument sessions in four-hour blocks. An engineer sits in and sets tone and level on the spot.",
     "svc.1.from": "4-hour block <b>KRW 250,000</b> · engineer included",
@@ -58,7 +58,7 @@
 
     "rate.eyebrow": "Rate",
     "rate.h2": "Studio rates",
-    "rate.txt": "Rates may adjust with the condition of the song and the scope of work. Send your files and we will come back with an exact quote and a schedule.",
+    "rate.txt": "Adjusted to scope; confirmed after inquiry.",
     "rate.1.ko": "Studio session",
     "rate.1.spec": "1 block (4 hours) · engineer included",
     "rate.1.price": "<b>250,000</b> KRW<em class=\"vat\">(excl. VAT)</em>",
@@ -86,7 +86,7 @@
 
     "about.eyebrow": "Studio",
     "about.h2": "Eight years, three producers,<br>a hundred tracks a year.",
-    "about.txt": "Eight years of steady work across a wide range of projects. Three producers run the studio on their own strengths, and every year more than a hundred tracks are finished, each in the direction it needs.",
+    "about.txt": "Eight years, three producers, 100+ tracks a year.",
     "about.n1": "Judgement built over eight years. A standard that holds across genres.",
     "about.n2": "Three producers. The right one takes the song, and we check each other.",
     "about.n3": "Over a hundred tracks a year. Arrangement, recording, mixing and mastering in one flow.",
@@ -97,18 +97,18 @@
 
     "gear.eyebrow": "Equipment",
     "gear.h2": "Studio equipment",
-    "gear.txt": "Recording to mastering, finished in the same room. This is the gear we actually work on.",
+    "gear.txt": "The gear we actually work on.",
 
     "guide.eyebrow": "Process",
     "guide.h2": "Three things to prepare",
-    "guide.txt": "Have these three ready and the first answer gets much more precise.",
+    "guide.txt": "Have these three ready.",
     "guide.s1": "Send a reference track or material that shows the direction you want.",
     "guide.s2": "Once we see the file layout and track count, we confirm the exact scope and how we will work.",
     "guide.s3": "Depending on the work and the schedule, we set the way the project runs.",
 
     "faq.eyebrow": "FAQ",
     "faq.h2": "Frequently asked",
-    "faq.side": "If your answer is not here, write to us. We will look and get back to you.",
+    "faq.side": "No answer here? Write to us.",
     "faq.q1": "What should I send with an inquiry?",
     "faq.a1": "The work you have in mind, your preferred schedule and any reference material. We look at it and reply with what fits the project.",
     "faq.q2": "How do revisions work?",
@@ -124,7 +124,7 @@
 
     "contact.eyebrow": "Contact",
     "contact.h2": "Project inquiry",
-    "contact.lead": "Send the work, the schedule and any references together. We read it and reply with the way that fits your project.",
+    "contact.lead": "Send the work, the schedule and your references.",
     "contact.copy": "Copy",
     "contact.copied": "Copied ✓",
     "contact.channel": "Channel",
@@ -191,11 +191,11 @@
 
     "work.eyebrow": "Selected Work",
     "work.h2": "主な作品",
-    "work.txt": "アルバム、ライブ、広告音楽まで。ADN MUSICが手がけた作品です。",
+    "work.txt": "アルバム、ライブ、広告音楽。",
 
     "svc.eyebrow": "サービス",
     "svc.h2": "音楽の全工程を、一つの部屋で",
-    "svc.txt": "作曲、編曲、録音、ボーカルチューン、ミックス、マスタリング。始めた場所で、最後まで仕上げます。",
+    "svc.txt": "作曲からマスタリングまで、ひとつのチームで。",
     "svc.1.ko": "レコーディング",
     "svc.1.desc": "ボーカルと楽器のセッションを4時間単位で。エンジニアが同席し、その場で音色とレベルを整えます。",
     "svc.1.from": "1枠（4時間） <b>250,000円</b> · エンジニア込み",
@@ -216,7 +216,7 @@
 
     "rate.eyebrow": "料金",
     "rate.h2": "スタジオ料金",
-    "rate.txt": "曲の状態と作業範囲により調整される場合があります。ファイルと合わせてご相談ください。正確なお見積りと日程をご案内します。",
+    "rate.txt": "作業範囲により調整し、ご相談後に確定します。",
     "rate.1.ko": "レコーディング",
     "rate.1.spec": "1枠（4時間）· エンジニア費用込み",
     "rate.1.price": "<b>250,000</b>円<em class=\"vat\">（税別）</em>",
@@ -244,7 +244,7 @@
 
     "about.eyebrow": "スタジオ",
     "about.h2": "8年、3人のプロデューサー、<br>年間100曲。",
-    "about.txt": "この8年、音楽制作を続けながら多様なプロジェクトを進めてきました。3人のプロデューサーがそれぞれの専門性で運営し、毎年100曲以上の制作を、曲ごとに合う方向で進めています。",
+    "about.txt": "8年、3人のプロデューサー、年間100曲以上。",
     "about.n1": "8年で積み上げた判断。ジャンルが違っても通じる基準があります。",
     "about.n2": "3人のプロデューサー。曲に合う人が担当し、互いにチェックします。",
     "about.n3": "年間100曲以上。編曲・録音・ミックス・マスタリングを一つの流れで。",
@@ -255,18 +255,18 @@
 
     "gear.eyebrow": "機材",
     "gear.h2": "スタジオ機材",
-    "gear.txt": "録音からマスタリングまで同じ場所で仕上げます。実際の制作で使っている機材です。",
+    "gear.txt": "実際の制作で使っている機材です。",
 
     "guide.eyebrow": "プロセス",
     "guide.h2": "ご相談前に三点だけ",
-    "guide.txt": "この三点を整理していただけると、最初の回答がぐっと正確になります。",
+    "guide.txt": "この三点をご用意ください。",
     "guide.s1": "希望する方向が分かるように、リファレンス曲や参考資料を一緒にお送りください。",
     "guide.s2": "ファイル構成とトラック数を確認したうえで、正確な作業範囲と進め方をご案内します。",
     "guide.s3": "作業内容と日程に合わせ、プロジェクトに合う形で進めます。",
 
     "faq.eyebrow": "FAQ",
     "faq.h2": "よくあるご質問",
-    "faq.side": "回答が見つからない場合はメールでお問い合わせください。確認のうえご案内します。",
+    "faq.side": "回答が見つからない場合はメールでご相談ください。",
     "faq.q1": "相談時には何を送ればいいですか？",
     "faq.a1": "作業内容、希望日程、参考にできるリファレンス資料をお送りください。確認後、プロジェクトに合わせてご案内します。",
     "faq.q2": "修正はどのように進みますか？",
@@ -282,7 +282,7 @@
 
     "contact.eyebrow": "お問い合わせ",
     "contact.h2": "制作のご相談",
-    "contact.lead": "作業内容と日程、リファレンス資料を一緒にお送りいただければ、確認のうえプロジェクトに合う形でご案内します。",
+    "contact.lead": "作業内容と日程、リファレンスをお送りください。",
     "contact.copy": "コピー",
     "contact.copied": "コピーしました ✓",
     "contact.channel": "チャンネル",
