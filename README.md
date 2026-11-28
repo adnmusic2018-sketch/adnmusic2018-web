@@ -20,9 +20,11 @@ assets/img/             이미지 (WebP), OG 이미지, 파비콘
 - 단가·연락처: `index.html`의 `#rate`, `#contact` 부분과 `assets/js/i18n.js` 사전을 함께 고칩니다.
 - 이미지: `assets/img/`의 WebP 파일을 같은 파일명으로 교체하면 됩니다.
 
-## 도메인 연결 (adnmusic2018.com)
+## 도메인 연결 (adnmusic2018.com) — 2026-11-28 완료
 
-DNS에 아래를 등록한 뒤, 저장소 Settings → Pages → Custom domain에 `adnmusic2018.com`을 입력합니다.
+Cloudflare Registrar 등록(만료 2027-11-28) · Cloudflare DNS(**DNS only, 프록시 OFF**) · 저장소 `CNAME` = `adnmusic2018.com` · Pages Custom domain + Enforce HTTPS ON · Let's Encrypt 인증서 발급 완료. `http`·`www` 모두 `https://adnmusic2018.com/`로 301.
+
+등록된 레코드 (참고)
 
 A 레코드 (호스트 `@`)
 
@@ -39,4 +41,4 @@ CNAME 레코드 (호스트 `www`)
 adnmusic2018-sketch.github.io
 ```
 
-HTTPS는 인증서 발급 후 "Enforce HTTPS"를 켭니다.
+HTTPS: 인증서 발급 완료, "Enforce HTTPS" ON (2026-11-28)
