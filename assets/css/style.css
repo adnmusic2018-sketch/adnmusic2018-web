@@ -701,7 +701,7 @@ i,em{font-style:normal}
     position:fixed;inset:0;z-index:98;
     flex-direction:column;justify-content:center;align-items:flex-start;gap:2px;
     padding:90px var(--pad) 56px;
-    background:rgba(8,8,10,.98);
+    background:#08080a;
     opacity:0;visibility:hidden;
     transition:opacity .4s var(--ease),visibility .4s;
   }
