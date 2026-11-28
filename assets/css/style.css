@@ -511,8 +511,8 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
 .pflb__scrim{position:absolute;inset:0;background:rgba(4,4,6,.93);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:pfLbFade .35s var(--ease) both}
 .pflb__panel{
   position:relative;z-index:1;
-  width:min(1060px,100%);max-height:calc(100svh - 24px);
-  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  width:min(1140px,100%);max-height:calc(100svh - 24px);
+  display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);
   background:var(--ink-3);border:1px solid rgba(242,239,233,.14);
   animation:pfLbIn .45s var(--ease) both;
   overflow:hidden;
@@ -922,6 +922,9 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
 @media (max-width:1120px){
   .shead__row{grid-template-columns:1fr;gap:16px}
   .hero__main{grid-template-columns:minmax(0,1fr) minmax(0,270px)}
+  .nav{gap:14px}
+  .nav a{font-size:.75rem}
+  .nav .nav__cta{padding:8px 13px}
   .notes{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 28px}
   .gearblock__txt{max-width:52ch}
 }

@@ -33,7 +33,7 @@
     "work.h2": "Selected work",
     "work.txt": "Albums, live sessions and commercial music.",
 
-    "pf.txt": "The work, cover by cover — albums, singles and live sessions from the studio. Narrow it by role.",
+    "pf.txt": "Every release, cover by cover. Filter by the role we took on.",
     "pf.filterAria": "Filter work by role",
     "pf.total": "/ 6 works",
     "pf.view": "View",
@@ -199,7 +199,7 @@
     "work.h2": "主な作品",
     "work.txt": "アルバム、ライブ、広告音楽。",
 
-    "pf.txt": "アルバムカバーで見る制作実績。アルバム・シングル・ライブを担当別に絞り込めます。",
+    "pf.txt": "これまでの制作をカバーで一覧に。担当別に絞り込めます。",
     "pf.filterAria": "担当別に絞り込む",
     "pf.total": "/ 6作品",
     "pf.view": "見る",
