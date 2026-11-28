@@ -1,0 +1,239 @@
+/* ADN MUSIC STUDIO — interactions */
+(function () {
+  'use strict';
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var I18N = window.AS_I18N;
+  if (I18N) I18N.init();
+
+  function t(key, fallback) {
+    if (I18N && I18N.t) return I18N.t(key);
+    return fallback || key;
+  }
+
+  /* ---------- header ---------- */
+  var head = document.getElementById('head');
+
+  function onScroll() {
+    if (head) head.classList.toggle('is-stuck', window.scrollY > 24);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  var navOpen = false;
+
+  function labelBurger() {
+    if (!burger) return;
+    burger.setAttribute('aria-label', t(navOpen ? 'a11y.menuClose' : 'a11y.menuOpen', navOpen ? '메뉴 닫기' : '메뉴 열기'));
+  }
+
+  function setNav(open) {
+    if (!nav || !burger) return;
+    navOpen = open;
+    nav.classList.toggle('is-open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    labelBurger();
+    document.body.classList.toggle('is-locked', open);
+    if (open) {
+      var first = nav.querySelector('a');
+      if (first) first.focus({ preventScroll: true });
+    }
+  }
+
+  if (burger) {
+    burger.addEventListener('click', function () {
+      setNav(burger.getAttribute('aria-expanded') !== 'true');
+    });
+  }
+  if (nav) {
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setNav(false);
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav && nav.classList.contains('is-open')) setNav(false);
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 900 && nav && nav.classList.contains('is-open')) setNav(false);
+  });
+  labelBurger();
+
+  if (I18N && I18N.onChange) I18N.onChange(labelBurger);
+
+  /* ---------- reveal on scroll ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+
+  if (!('IntersectionObserver' in window) || reduce) {
+    reveals.forEach(function (el) { el.classList.add('is-in'); });
+  } else {
+    var groups = new Map();
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        var siblings = groups.get(el.parentElement) || [];
+        var idx = siblings.indexOf(el);
+        el.style.setProperty('--d', Math.min(idx, 6) * 70 + 'ms');
+        el.classList.add('is-in');
+        io.unobserve(el);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+
+    reveals.forEach(function (el) {
+      if (!groups.has(el.parentElement)) groups.set(el.parentElement, []);
+      groups.get(el.parentElement).push(el);
+      io.observe(el);
+    });
+  }
+
+  /* ---------- stat counters ---------- */
+  var counters = Array.prototype.slice.call(document.querySelectorAll('[data-count]'));
+
+  function runCounter(el) {
+    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+    if (reduce) { el.textContent = String(target); return; }
+    var start = performance.now();
+    var dur = 1200;
+    function step(now) {
+      var p = Math.min((now - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  if (counters.length) {
+    if (!('IntersectionObserver' in window)) {
+      counters.forEach(runCounter);
+    } else {
+      var cio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { runCounter(entry.target); cio.unobserve(entry.target); }
+        });
+      }, { threshold: 0.6 });
+      counters.forEach(function (el) { cio.observe(el); });
+    }
+  }
+
+  /* ---------- copy email ---------- */
+  var copyBtn = document.getElementById('copy');
+  var EMAIL = 'adnmusic2018@gmail.com';
+
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var text = copyBtn.getAttribute('data-copy') || EMAIL;
+      var done = function () {
+        copyBtn.textContent = t('contact.copied', '복사됨 ✓');
+        copyBtn.classList.add('is-done');
+        window.setTimeout(function () {
+          copyBtn.textContent = t('contact.copy', '복사');
+          copyBtn.classList.remove('is-done');
+        }, 2200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () {
+          if (legacyCopy(text)) done();
+        });
+      } else if (legacyCopy(text)) {
+        done();
+      }
+    });
+  }
+
+  /* ---------- inquiry form → mailto ---------- */
+  var form = document.getElementById('inquiry');
+  var status = document.getElementById('formStatus');
+
+  function fieldOf(input) { return input.closest('.field'); }
+
+  if (form) {
+    var required = Array.prototype.slice.call(form.querySelectorAll('[required]'));
+
+    required.forEach(function (input) {
+      input.addEventListener('input', function () {
+        var f = fieldOf(input);
+        if (f && input.value.trim()) f.classList.remove('is-error');
+      });
+    });
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      var missing = required.filter(function (i) { return !i.value.trim(); });
+      if (missing.length) {
+        missing.forEach(function (i) {
+          var f = fieldOf(i);
+          if (f) f.classList.add('is-error');
+        });
+        if (status) status.textContent = t('form.need', '이름·연락처·작업 내용을 입력해 주세요.');
+        missing[0].focus();
+        return;
+      }
+
+      var val = function (id) {
+        var el = document.getElementById(id);
+        return el ? el.value.trim() : '';
+      };
+      var name = val('f-name');
+      var contact = val('f-contact');
+      var type = val('f-type');
+      var due = val('f-due');
+      var msg = val('f-msg');
+
+      var subject = '[Project inquiry] ' + (type || 'Work') + ' — ' + name;
+      var body = [
+        'Name / Company: ' + name,
+        'Contact: ' + contact,
+        'Type: ' + type,
+        'Schedule: ' + (due || '-'),
+        '',
+        'Details',
+        '--------------------------------',
+        msg,
+        '',
+        '--------------------------------',
+        'Sent from the ADN Music Studio website'
+      ].join('\n');
+
+      var href = 'mailto:' + EMAIL +
+        '?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+
+      window.location.href = href;
+
+      if (status) status.textContent = t('form.sent', '메일 앱이 열리면 그대로 전송해 주세요. 열리지 않으면 ' + EMAIL + ' 으로 보내주세요.');
+    });
+  }
+
+  /* ---------- anchor offset for fixed header ---------- */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href');
+    if (id === '#' || id.length < 2) return;
+    var target = document.querySelector(id);
+    if (!target) return;
+    e.preventDefault();
+    var top = target.getBoundingClientRect().top + window.scrollY - 64;
+    window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
+    history.replaceState(null, '', id);
+  });
+})();

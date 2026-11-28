@@ -1,0 +1,425 @@
+/* ADN MUSIC STUDIO — KR / EN / JP dictionary */
+(function () {
+  'use strict';
+
+  var EN = {
+    "a11y.skip": "Skip to content",
+    "a11y.menuOpen": "Open menu",
+    "a11y.menuClose": "Close menu",
+    "a11y.copy": "Copy email address",
+
+    "nav.work": "Work",
+    "nav.service": "Services",
+    "nav.rate": "Rates",
+    "nav.studio": "Studio",
+    "nav.faq": "FAQ",
+    "nav.cta": "Project inquiry",
+    "nav.faq2": "Contact",
+
+    "hero.est": "Since 2018",
+    "hero.loc": "Guri, Korea",
+    "hero.title": "From the first idea<br>to the final master.",
+    "hero.line": "Composition · Arrangement · Recording · Mixing · Mastering",
+    "hero.lead": "Composition and arrangement, recording and vocal tuning, mixing and mastering.<br>One team designs the direction of a song, from the first session to the last.",
+    "hero.cta": "Start a project",
+    "hero.cta2": "Selected work",
+    "hero.creditsLabel": "Selected credits",
+    "stats.years": "Years",
+    "stats.producers": "Producers",
+    "stats.tracks": "Tracks a year",
+
+    "work.eyebrow": "Selected Work",
+    "work.h2": "Selected work",
+    "work.txt": "Albums, live sessions and commercial music — records ADN Music has worked on.",
+
+    "svc.eyebrow": "Service",
+    "svc.h2": "Every stage, in one room",
+    "svc.txt": "Composition, arrangement, recording, vocal tuning, mixing, mastering. It starts here and it ends here.",
+    "svc.1.ko": "Recording",
+    "svc.1.desc": "Vocals and instrument sessions in four-hour blocks. An engineer sits in and sets tone and level on the spot.",
+    "svc.1.from": "4-hour block <b>KRW 250,000</b> · engineer included",
+    "svc.2.ko": "Composition · Arrangement",
+    "svc.2.desc": "Melody, arrangement and instrumentation — the frame of the song. We agree on the direction against your references before we begin.",
+    "svc.2.from": "From <b>KRW 800,000</b> · depends on instrumentation",
+    "svc.3.ko": "Mixing",
+    "svc.3.desc": "The same source sounds different depending on how it is handled. We design the texture and balance each song needs.",
+    "svc.3.from": "20 tracks <b>KRW 250,000</b> · 10 revisions included",
+    "svc.4.ko": "Mastering",
+    "svc.4.desc": "Final loudness and balance, finished so the track holds together in any listening environment.",
+    "svc.4.from": "<b>KRW 100,000</b> · instrumental master included · unlimited revisions",
+    "svc.5.ko": "Audio for Video",
+    "svc.5.desc": "Music and sound shaped to the pacing and mood of commercials, brand films and promos. Video production can be connected.",
+    "svc.5.from": "Quoted to <b>scope</b>",
+
+    "rate.eyebrow": "Rate",
+    "rate.h2": "Studio rates",
+    "rate.txt": "Rates may adjust with the condition of the song and the scope of work. Send your files and we will come back with an exact quote and a schedule.",
+    "rate.1.ko": "Recording",
+    "rate.1.spec": "1 block (4 hours) · engineer included",
+    "rate.1.price": "<b>250,000</b> KRW",
+    "rate.2.ko": "Mixing",
+    "rate.2.spec": "Base 20 tracks (20 or fewer)<br>+15,000 KRW per extra track<br>10 revisions included · 50,000 KRW each after",
+    "rate.2.price": "<b>250,000</b> KRW",
+    "rate.3.ko": "Mastering",
+    "rate.3.spec": "Instrumental master included · unlimited revisions",
+    "rate.3.price": "<b>100,000</b> KRW",
+    "rate.4.ko": "Composition · Arrangement",
+    "rate.4.spec": "From 800,000 KRW · varies with instrumentation",
+    "rate.4.price": "Price on <b>request</b>",
+    "rate.5.ko": "AI track retracking",
+    "rate.5.spec": "From 400,000 KRW · varies with instruments and track count",
+    "rate.5.price": "From <b>400,000</b> KRW",
+    "rate.6.ko": "AI track mastering",
+    "rate.6.spec": "Per track · mastering for AI-generated tracks",
+    "rate.6.price": "<b>20,000</b> KRW",
+    "rate.note": "Prices shown are base rates. They adjust with track count, instrumentation and schedule, and the final figure is confirmed after inquiry.",
+
+    "about.eyebrow": "Studio",
+    "about.h2": "Eight years, three producers,<br>a hundred tracks a year.",
+    "about.txt": "Eight years of steady work across a wide range of projects. Three producers run the studio on their own strengths, and every year more than a hundred tracks are finished, each in the direction it needs.",
+    "about.n1": "Judgement built over eight years. A standard that holds across genres.",
+    "about.n2": "Three producers. The right one takes the song, and we check each other.",
+    "about.n3": "Over a hundred tracks a year. Arrangement, recording, mixing and mastering in one flow.",
+    "about.n4": "One team designs it from beginning to end. It is never handed off midway.",
+
+    "gear.eyebrow": "Equipment",
+    "gear.h2": "Studio equipment",
+    "gear.txt": "Recording to mastering, finished in the same room. This is the gear we actually work on.",
+    "gear.video": "Aputure · Nanlite lighting",
+
+    "guide.eyebrow": "Process",
+    "guide.h2": "Three things to prepare",
+    "guide.txt": "Have these three ready and the first answer gets much more precise.",
+    "guide.s1": "Send a reference track or material that shows the direction you want.",
+    "guide.s2": "Once we see the file layout and track count, we confirm the exact scope and how we will work.",
+    "guide.s3": "Depending on the work and the schedule, we set the way the project runs.",
+
+    "faq.eyebrow": "FAQ",
+    "faq.h2": "Frequently asked",
+    "faq.q1": "What should I send with an inquiry?",
+    "faq.a1": "The work you have in mind, your preferred schedule and any reference material. We look at it and reply with what fits the project.",
+    "faq.q2": "How do revisions work?",
+    "faq.a2": "Mixing includes ten revisions; beyond that it is 50,000 KRW per round. Mastering is unlimited. Composition and arrangement vary with scope, and we explain that at the inquiry.",
+    "faq.q3": "Which files do you need?",
+    "faq.a3": "Multitrack (or stem) WAV files, a reference to work against, and a short note on what you want. We confirm the track count first, then the exact scope.",
+    "faq.q4": "How long does it take?",
+    "faq.a4": "It depends on the number of songs and tracks and which stages are involved. If you have a deadline, tell us at the inquiry and we will work to a schedule that fits.",
+    "faq.q5": "Can you work on AI-generated songs?",
+    "faq.a5": "Yes. AI track retracking starts at 400,000 KRW and AI track mastering is 20,000 KRW per track. Vocal and instrument parts change the track count, so we quote exactly after inquiry.",
+    "faq.q6": "Do you handle audio for video?",
+    "faq.a6": "Yes. We shape the music and sound to commercials, brand films and promos, and can connect video production (Curtain Call Studio) when it is needed.",
+
+    "contact.eyebrow": "Contact",
+    "contact.h2": "Project inquiry",
+    "contact.lead": "Send the work, the schedule and any references together. We read it and reply with the way that fits your project.",
+    "contact.copy": "Copy",
+    "contact.copied": "Copied ✓",
+    "contact.channel": "Channel",
+    "contact.kakao": "KakaoTalk Open Chat ↗",
+
+    "form.name": "Name / Company",
+    "form.contact": "Phone or email",
+    "form.type": "Type of work",
+    "form.due": "Preferred schedule",
+    "form.duePh": "e.g. mid-December",
+    "form.msg": "Project details",
+    "form.msgHint": "songs · tracks · references",
+    "form.opt1": "Recording",
+    "form.opt2": "Mixing",
+    "form.opt3": "Mastering",
+    "form.opt4": "Composition · Arrangement",
+    "form.opt5": "AI track retracking",
+    "form.opt6": "AI track mastering",
+    "form.opt7": "Audio for video",
+    "form.opt8": "Other",
+    "form.submit": "Send by email",
+    "form.note": "The button opens your mail app with the details filled in. Without one, write to adnmusic2018@gmail.com.",
+    "form.need": "Please fill in your name, contact and project details.",
+    "form.sent": "Send it from your mail app once it opens. If nothing opens, write to adnmusic2018@gmail.com.",
+
+    "foot.tagline": "From the first note to the final master,<br>in one continuous flow.",
+    "foot.top": "Back to top",
+    "biz.name": "Business",
+    "biz.ceo": "CEO",
+    "biz.reg": "Registration no.",
+
+    "meta.title": "ADN Music Studio | Composition, Mixing & Mastering",
+    "meta.desc": "ADN Music Studio — composition, arrangement, recording, mixing, mastering and AI track retracking. Eight years, 100+ tracks a year. Rates, equipment and selected credits."
+  };
+
+  var JA = {
+    "a11y.skip": "本文へスキップ",
+    "a11y.menuOpen": "メニューを開く",
+    "a11y.menuClose": "メニューを閉じる",
+    "a11y.copy": "メールアドレスをコピー",
+
+    "nav.work": "作品",
+    "nav.service": "サービス",
+    "nav.rate": "料金",
+    "nav.studio": "スタジオ",
+    "nav.faq": "FAQ",
+    "nav.cta": "制作のご相談",
+    "nav.faq2": "お問い合わせ",
+
+    "hero.est": "2018年設立",
+    "hero.loc": "韓国 九里",
+    "hero.title": "音楽のはじまりから<br>仕上げまで。",
+    "hero.line": "作曲 · 編曲 · レコーディング · ミックス · マスタリング",
+    "hero.lead": "作曲と編曲、レコーディングとボーカルチューン、ミックスとマスタリングまで。<br>曲ごとに合う方向を、最初から最後まで一つのチームで設計します。",
+    "hero.cta": "制作のご相談",
+    "hero.cta2": "主な作品",
+    "hero.creditsLabel": "主なクレジット",
+    "stats.years": "年",
+    "stats.producers": "プロデューサー",
+    "stats.tracks": "年間制作曲数",
+
+    "work.eyebrow": "Selected Work",
+    "work.h2": "主な作品",
+    "work.txt": "アルバム、ライブ、広告音楽まで。ADN MUSICが手がけた作品です。",
+
+    "svc.eyebrow": "サービス",
+    "svc.h2": "音楽の全工程を、一つの部屋で",
+    "svc.txt": "作曲、編曲、録音、ボーカルチューン、ミックス、マスタリング。始めた場所で、最後まで仕上げます。",
+    "svc.1.ko": "レコーディング",
+    "svc.1.desc": "ボーカルと楽器のセッションを4時間単位で。エンジニアが同席し、その場で音色とレベルを整えます。",
+    "svc.1.from": "1枠（4時間） <b>250,000円</b> · エンジニア込み",
+    "svc.2.ko": "作曲 · 編曲",
+    "svc.2.desc": "メロディ、編曲、楽器構成まで曲の骨格をつくります。リファレンスを基準に方向を先に合わせてから入ります。",
+    "svc.2.from": "最低 <b>800,000円〜</b> · 楽器構成により異なる",
+    "svc.3.ko": "ミックス",
+    "svc.3.desc": "同じ素材でも扱い方で結果は変わります。曲ごとに最適な質感とバランスを設計します。",
+    "svc.3.from": "基本20トラック <b>250,000円</b> · 修正10回込み",
+    "svc.4.ko": "マスタリング",
+    "svc.4.desc": "最終的な音量感とバランスを整え、どの環境でも安定して届くように仕上げます。",
+    "svc.4.from": "<b>100,000円</b> · Inst込み · 修正無制限",
+    "svc.5.ko": "広告 · 映像音源",
+    "svc.5.desc": "広告、ブランド、プロモーション映像の流れと雰囲気に合わせて音源を整えます。映像制作との連携も可能です。",
+    "svc.5.from": "作業範囲により <b>お見積り</b>",
+
+    "rate.eyebrow": "料金",
+    "rate.h2": "スタジオ料金",
+    "rate.txt": "曲の状態と作業範囲により調整される場合があります。ファイルと合わせてご相談ください。正確なお見積りと日程をご案内します。",
+    "rate.1.ko": "レコーディング",
+    "rate.1.spec": "1枠（4時間）· エンジニア費用込み",
+    "rate.1.price": "<b>250,000</b>円",
+    "rate.2.ko": "ミックス",
+    "rate.2.spec": "基本20トラック（20以下も同額）<br>超過は1トラックにつき +15,000円<br>修正10回込み · 超過は1回 50,000円",
+    "rate.2.price": "<b>250,000</b>円",
+    "rate.3.ko": "マスタリング",
+    "rate.3.spec": "Instマスタリング込み · 修正無制限",
+    "rate.3.price": "<b>100,000</b>円",
+    "rate.4.ko": "作曲 · 編曲",
+    "rate.4.spec": "最低800,000円〜 · 楽器構成により異なる",
+    "rate.4.price": "料金<b>要相談</b>",
+    "rate.5.ko": "AI生成曲リトラッキング",
+    "rate.5.spec": "400,000円〜 · 楽器数・トラック数により異なる",
+    "rate.5.price": "<b>400,000</b>円〜",
+    "rate.6.ko": "AI曲マスタリング",
+    "rate.6.spec": "1曲単位 · AI生成トラック専用マスタリング",
+    "rate.6.price": "<b>20,000</b>円",
+    "rate.note": "表示価格は基本料金です。トラック数、楽器構成、日程により調整され、最終金額はご相談後に確定します。",
+
+    "about.eyebrow": "スタジオ",
+    "about.h2": "8年、3人のプロデューサー、<br>年間100曲。",
+    "about.txt": "この8年、音楽制作を続けながら多様なプロジェクトを進めてきました。3人のプロデューサーがそれぞれの専門性で運営し、毎年100曲以上の制作を、曲ごとに合う方向で進めています。",
+    "about.n1": "8年で積み上げた判断。ジャンルが違っても通じる基準があります。",
+    "about.n2": "3人のプロデューサー。曲に合う人が担当し、互いにチェックします。",
+    "about.n3": "年間100曲以上。編曲・録音・ミックス・マスタリングを一つの流れで。",
+    "about.n4": "最初から最後まで一つのチームが設計します。途中で引き継ぎません。",
+
+    "gear.eyebrow": "機材",
+    "gear.h2": "スタジオ機材",
+    "gear.txt": "録音からマスタリングまで同じ場所で仕上げます。実際の制作で使っている機材です。",
+    "gear.video": "Aputure · Nanlite 照明",
+
+    "guide.eyebrow": "プロセス",
+    "guide.h2": "ご相談前に三点だけ",
+    "guide.txt": "この三点を整理していただけると、最初の回答がぐっと正確になります。",
+    "guide.s1": "希望する方向が分かるように、リファレンス曲や参考資料を一緒にお送りください。",
+    "guide.s2": "ファイル構成とトラック数を確認したうえで、正確な作業範囲と進め方をご案内します。",
+    "guide.s3": "作業内容と日程に合わせ、プロジェクトに合う形で進めます。",
+
+    "faq.eyebrow": "FAQ",
+    "faq.h2": "よくあるご質問",
+    "faq.q1": "相談時には何を送ればいいですか？",
+    "faq.a1": "作業内容、希望日程、参考にできるリファレンス資料をお送りください。確認後、プロジェクトに合わせてご案内します。",
+    "faq.q2": "修正はどのように進みますか？",
+    "faq.a2": "ミックスは基本10回の修正が含まれ、超過分は1回50,000円です。マスタリングは修正無制限です。作曲・編曲は作業範囲により進め方が変わるため、ご相談時にお伝えします。",
+    "faq.q3": "必要なファイルは何ですか？",
+    "faq.a3": "マルチトラック（またはステム）のWAVファイルと、基準となるリファレンス、ご要望をまとめてお送りください。トラック数を確認してから正確な作業範囲をご案内します。",
+    "faq.q4": "納期はどのくらいですか？",
+    "faq.a4": "曲数とトラック数、ミックス・マスタリングの工程により異なります。締切がある場合はご相談時にお知らせください。可能な日程で調整します。",
+    "faq.q5": "AIで作った曲も対応できますか？",
+    "faq.a5": "可能です。AI生成曲のリトラッキングは400,000円から、AI曲のマスタリングは1曲20,000円です。ボーカルや楽器構成によりトラック数が変わるため、正確な金額はご相談でご案内します。",
+    "faq.q6": "映像の音源編集もできますか？",
+    "faq.a6": "可能です。広告・ブランド・プロモーション映像に合わせて音源を整え、必要であれば映像制作（Curtain Call Studio）までご紹介できます。",
+
+    "contact.eyebrow": "お問い合わせ",
+    "contact.h2": "制作のご相談",
+    "contact.lead": "作業内容と日程、リファレンス資料を一緒にお送りいただければ、確認のうえプロジェクトに合う形でご案内します。",
+    "contact.copy": "コピー",
+    "contact.copied": "コピーしました ✓",
+    "contact.channel": "チャンネル",
+    "contact.kakao": "カカオトーク オープンチャット ↗",
+
+    "form.name": "お名前 / 所属",
+    "form.contact": "連絡先またはメール",
+    "form.type": "作業の種類",
+    "form.due": "希望日程",
+    "form.duePh": "例：12月中旬",
+    "form.msg": "作業内容",
+    "form.msgHint": "曲数・トラック数・リファレンス",
+    "form.opt1": "レコーディング",
+    "form.opt2": "ミックス",
+    "form.opt3": "マスタリング",
+    "form.opt4": "作曲 · 編曲",
+    "form.opt5": "AI生成曲リトラッキング",
+    "form.opt6": "AI曲マスタリング",
+    "form.opt7": "映像音源",
+    "form.opt8": "その他",
+    "form.submit": "メールで送る",
+    "form.note": "ボタンを押すとメールアプリが開き、内容が自動で入力されます。メールアプリがない場合は adnmusic2018@gmail.com までお送りください。",
+    "form.need": "お名前・連絡先・作業内容をご入力ください。",
+    "form.sent": "メールアプリが開いたらそのまま送信してください。開かない場合は adnmusic2018@gmail.com までお送りください。",
+
+    "foot.tagline": "音楽のはじまりから仕上げまで、<br>一つの流れで制作します。",
+    "foot.top": "ページ上部へ",
+    "biz.name": "商号",
+    "biz.ceo": "代表",
+    "biz.reg": "事業者登録番号",
+
+    "meta.title": "ADN MUSIC STUDIO | 作曲・ミックス・マスタリング",
+    "meta.desc": "ADN MUSIC STUDIO（ADN MUSIC／韓国）— 作曲・編曲・録音・ミックス・マスタリング、AI生成曲のリトラッキング。8年、年間100曲以上の制作。料金・機材・主な作品をご覧いただけます。"
+  };
+
+  var DICT = { en: EN, ja: JA };
+  var KO_RUNTIME = {
+    "a11y.menuOpen": "메뉴 열기",
+    "a11y.menuClose": "메뉴 닫기",
+    "contact.copy": "복사",
+    "contact.copied": "복사됨 ✓",
+    "form.need": "이름·연락처·작업 내용을 입력해 주세요.",
+    "form.sent": "메일 앱이 열리면 그대로 전송해 주세요. 열리지 않으면 adnmusic2018@gmail.com 으로 보내주세요."
+  };
+  var LANG_META = {
+    ko: { htmlLang: "ko", ogLocale: "ko_KR" },
+    en: { htmlLang: "en", ogLocale: "en_US" },
+    ja: { htmlLang: "ja", ogLocale: "ja_JP" }
+  };
+  var STORE = "adn-lang";
+  var current = "ko";
+  var originals = new Map();   // key -> { el, html / attr }
+  var listeners = [];
+
+  function collect() {
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var key = el.getAttribute("data-i18n");
+      if (!originals.has(key)) originals.set(key, []);
+      originals.get(key).push({ el: el, mode: "html", value: el.innerHTML });
+    });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
+      var key = el.getAttribute("data-i18n-placeholder");
+      if (!originals.has(key)) originals.set(key, []);
+      originals.get(key).push({ el: el, mode: "placeholder", value: el.getAttribute("placeholder") || "" });
+    });
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+      var key = el.getAttribute("data-i18n-aria");
+      if (!originals.has(key)) originals.set(key, []);
+      originals.get(key).push({ el: el, mode: "aria", value: el.getAttribute("aria-label") || "" });
+    });
+  }
+
+  function applyMeta(dict) {
+    if (dict["meta.title"]) document.title = dict["meta.title"];
+    var desc = dict["meta.desc"];
+    if (desc) {
+      var m = document.querySelector('meta[name="description"]');
+      if (m) m.setAttribute("content", desc);
+      var ogd = document.querySelector('meta[property="og:description"]');
+      if (ogd) ogd.setAttribute("content", desc);
+      var twd = document.querySelector('meta[name="twitter:description"]');
+      if (twd) twd.setAttribute("content", desc);
+    }
+    if (dict["meta.title"]) {
+      var ogt = document.querySelector('meta[property="og:title"]');
+      if (ogt) ogt.setAttribute("content", dict["meta.title"]);
+      var twt = document.querySelector('meta[name="twitter:title"]');
+      if (twt) twt.setAttribute("content", dict["meta.title"]);
+    }
+  }
+
+  function setLang(lang, silent) {
+    if (lang !== "en" && lang !== "ja") lang = "ko";
+    current = lang;
+    var dict = DICT[lang] || {};
+
+    originals.forEach(function (entries, key) {
+      entries.forEach(function (item) {
+        var v = (lang === "ko") ? null : dict[key];
+        if (v === undefined || v === null) v = (lang === "ko") ? item.value : null;
+        if (v === null) return;
+        if (item.mode === "html") item.el.innerHTML = v;
+        else if (item.mode === "placeholder") item.el.setAttribute("placeholder", v);
+        else item.el.setAttribute("aria-label", v);
+      });
+    });
+
+    var meta = LANG_META[lang];
+    document.documentElement.setAttribute("lang", meta.htmlLang);
+    var ogl = document.querySelector('meta[property="og:locale"]');
+    if (ogl) ogl.setAttribute("content", meta.ogLocale);
+
+    if (lang === "ko") {
+      document.title = "ADN 뮤직스튜디오 | 작곡·편곡·믹싱·마스터링 · 에이디엔뮤직";
+      var d = document.querySelector('meta[name="description"]');
+      if (d) d.setAttribute("content", "ADN 뮤직스튜디오(에이디엔뮤직) — 작곡·편곡·녹음·믹싱·마스터링과 AI 생성곡 리트래킹. 8년, 연 100곡 이상의 작업. 스튜디오 단가와 장비, 대표 작업물을 확인하세요.");
+    } else {
+      applyMeta(dict);
+    }
+
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.classList.toggle("is-active", b.getAttribute("data-lang") === lang);
+    });
+
+    try { localStorage.setItem(STORE, lang); } catch (e) {}
+
+    if (!silent) listeners.forEach(function (fn) { try { fn(lang); } catch (e) {} });
+  }
+
+  function t(key) {
+    var dict = (current === "ko") ? KO_RUNTIME : (DICT[current] || {});
+    if (dict[key]) return dict[key];
+    if (originals.has(key) && originals.get(key)[0]) {
+      return originals.get(key)[0].value.replace(/<[^>]+>/g, "");
+    }
+    return key;
+  }
+
+  function init() {
+    collect();
+
+    var saved = null;
+    try { saved = localStorage.getItem(STORE); } catch (e) {}
+    if (saved !== "ko" && saved !== "en" && saved !== "ja") {
+      var nav = (navigator.language || "ko").toLowerCase();
+      if (nav.indexOf("ja") === 0) saved = "ja";
+      else if (nav.indexOf("ko") === 0) saved = "ko";
+      else saved = "ko";   // default Korean for everyone else
+    }
+
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+    });
+
+    setLang(saved, true);
+  }
+
+  window.AS_I18N = {
+    t: t,
+    setLang: setLang,
+    get lang() { return current; },
+    onChange: function (fn) { listeners.push(fn); },
+    init: init
+  };
+
+}).call(this);

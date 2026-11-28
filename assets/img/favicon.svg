@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ADN Music Studio">
+  <rect width="64" height="64" rx="10" fill="#0a0a0b"/>
+  <path d="M11 39c6.8 0 6.8-14 13.7-14 6.8 0 6.8 14 13.6 14 6.9 0 6.9-14 13.7-14"
+        fill="none" stroke="#e9e6e0" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
