@@ -33,9 +33,9 @@
     "work.h2": "Selected work",
     "work.txt": "Albums, live sessions and commercial music.",
 
-    "pf.txt": "Every release, cover by cover. Filter by the role we took on.",
+    "pf.txt": "Every release since 2018 — our own label, our artists and the sessions we played — filter to browse.",
     "pf.filterAria": "Filter work by role",
-    "pf.total": "/ 6 works",
+    "pf.total": "/ 97 releases",
     "pf.view": "View",
     "pf.listen": "Listen / Watch",
     "pf.close": "Close",
@@ -200,9 +200,9 @@
     "work.h2": "主な作品",
     "work.txt": "アルバム、ライブ、広告音楽。",
 
-    "pf.txt": "これまでの制作をカバーで一覧に。担当別に絞り込めます。",
+    "pf.txt": "2018年からこれまでの全リリース。レーベル・アーティスト・参加作品別に絞り込めます。",
     "pf.filterAria": "担当別に絞り込む",
-    "pf.total": "/ 6作品",
+    "pf.total": "/ 97作品",
     "pf.view": "見る",
     "pf.listen": "視聴する",
     "pf.close": "閉じる",

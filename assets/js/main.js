@@ -80,7 +80,7 @@
         el.classList.add('is-in');
         io.unobserve(el);
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
 
     reveals.forEach(function (el) {
       if (!groups.has(el.parentElement)) groups.set(el.parentElement, []);

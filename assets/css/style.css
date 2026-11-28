@@ -496,13 +496,15 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
 .pfcard__view::after{content:"↗";font-size:.6rem;line-height:1}
 .pfcard:hover .pfcard__view,.pfcard:focus-visible .pfcard__view{opacity:1;transform:none}
 .pfcard__cap{display:block;padding-top:12px;margin-top:11px;border-top:1px solid var(--line-2)}
+@media (min-width:1200px){.pfgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1560px){.pfgrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 .pfcard__artist{
   display:block;font-family:var(--latin);font-size:.57rem;font-weight:600;
   letter-spacing:.18em;text-transform:uppercase;color:var(--mute);
 }
-.pfcard__title{display:block;margin-top:3px;font-size:.94rem;font-weight:600;letter-spacing:-.015em;line-height:1.35;color:var(--paper)}
+.pfcard__title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:3px;font-size:.94rem;font-weight:600;letter-spacing:-.015em;line-height:1.35;color:var(--paper)}
 .pfcard__title em{color:var(--mute);font-size:.86em;font-weight:400;margin-left:2px}
-.pfcard__roles{display:block;margin-top:4px;font-size:.62rem;letter-spacing:.06em;color:var(--mute);transition:color .35s}
+.pfcard__roles{display:block;margin-top:4px;font-size:.6rem;letter-spacing:.05em;line-height:1.6;color:var(--mute);font-variant-numeric:tabular-nums;transition:color .35s}
 .pfcard:hover .pfcard__roles,.pfcard:focus-visible .pfcard__roles{color:var(--accent)}
 
 /* portfolio lightbox */
