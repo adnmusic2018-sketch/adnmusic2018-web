@@ -477,12 +477,38 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
 }
 .pfcount b{color:var(--paper);font-weight:700;margin-right:4px}
 
+/* show more / less */
+.pfmore{display:flex;justify-content:center;margin-top:clamp(28px,3.4vw,44px)}
+.pfmore[hidden]{display:none!important}
+.pfmore__btn{
+  display:inline-flex;align-items:center;gap:11px;
+  padding:14px 28px;border:1px solid rgba(242,239,233,.26);border-radius:999px;
+  background:rgba(242,239,233,.02);cursor:pointer;
+  font-family:var(--latin);font-size:.62rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--paper);
+  transition:border-color .35s var(--ease),background .35s var(--ease),color .35s;
+}
+.pfmore__btn:hover,.pfmore__btn:focus-visible{border-color:rgba(242,239,233,.7);background:rgba(242,239,233,.09)}
+.pfmore__n{font-style:normal;font-size:.58rem;font-weight:600;letter-spacing:.06em;color:var(--accent);font-variant-numeric:tabular-nums}
+.pfmore__btn[aria-expanded="true"] .pfmore__n{display:none}
+.pfmore__less{display:none}
+.pfmore__btn[aria-expanded="true"] .pfmore__more{display:none}
+.pfmore__btn[aria-expanded="true"] .pfmore__less{display:inline}
+.pfmore__chev{
+  width:6px;height:6px;margin-top:-3px;flex:none;
+  border-right:1px solid currentColor;border-bottom:1px solid currentColor;
+  transform:rotate(45deg);
+  transition:transform .35s var(--ease),margin .35s var(--ease);
+}
+.pfmore__btn[aria-expanded="true"] .pfmore__chev{transform:rotate(-135deg);margin-top:2px}
+
 .pfgrid{
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
   gap:clamp(22px,2.6vw,34px) clamp(14px,1.8vw,22px);
 }
 .pfitem{display:block}
 .pfitem.is-hidden{display:none}
+.pfitem.is-more-hidden{display:none}
 .pfgrid.is-fade .pfitem:not(.is-hidden){animation:pfFade .5s var(--ease) both}
 @keyframes pfFade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
@@ -515,6 +541,8 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
 .pfcard__cap{display:block;padding-top:12px;margin-top:11px;border-top:1px solid var(--line-2)}
 @media (min-width:1200px){.pfgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (min-width:1560px){.pfgrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+/* the six-item preview sits as a clean 3×2 block */
+@media (min-width:1200px){.pfgrid.is-clamped{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .pfcard__artist{
   display:block;font-family:var(--latin);font-size:.57rem;font-weight:600;
   letter-spacing:.18em;text-transform:uppercase;color:var(--mute);
@@ -1041,7 +1069,7 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
 /* ---------- 04 artists ---------- */
 .sec--artists{background:var(--ink-2);border-top:1px solid var(--line-2)}
 
-.artists{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,26px)}
+.artists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.8vw,34px);max-width:920px;margin-inline:auto}
 .artist{min-width:0}
 .artist__media{
   margin:0;position:relative;overflow:hidden;
@@ -1161,6 +1189,8 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
   .pffilter{gap:12px 16px;align-items:flex-start;flex-direction:column}
   .pfbtn{padding:7px 12px;font-size:.55rem;letter-spacing:.12em}
   .pfcount{display:none}
+  .pfmore__btn{padding:12px 22px;font-size:.55rem;letter-spacing:.14em;gap:9px}
+  .pfmore{margin-top:26px}
   .pfcard__cap{padding-top:10px;margin-top:9px}
   .pfcard__title{font-size:.84rem}
   .pfcard__roles{font-size:.56rem}

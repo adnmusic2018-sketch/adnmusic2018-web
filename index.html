@@ -36,7 +36,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=32">
+<link rel="stylesheet" href="assets/css/style.css?v=33">
 <script>document.documentElement.classList.add('js');</script>
 <noscript><style>#rate[hidden]{display:block!important}</style></noscript>
 
@@ -1390,6 +1390,15 @@
         </li>
       </ul>
 
+      <div class="pfmore" id="pfmorewrap">
+        <button class="pfmore__btn" type="button" id="pfmore" aria-controls="pfgrid" aria-expanded="false">
+          <span class="pfmore__more" data-i18n="pf.more">더보기</span>
+          <span class="pfmore__less" data-i18n="pf.less">접기</span>
+          <i class="pfmore__n" id="pfmoreN" aria-hidden="true">+91</i>
+          <span class="pfmore__chev" aria-hidden="true"></span>
+        </button>
+      </div>
+
       <div class="pflb" id="pflb" hidden>
         <div class="pflb__scrim" data-pf-close></div>
         <div class="pflb__panel" role="dialog" aria-modal="true" aria-label="포트폴리오 크게 보기" data-i18n-aria="pf.dialogAria">
@@ -1498,7 +1507,7 @@
         <p class="label"><span class="label__n">04</span></p>
         <div class="shead__row">
           <h2 class="h2">ARTISTS</h2>
-          <p class="shead__txt" data-i18n="at.txt">에이디엔뮤직과 함께 음반을 만드는 아티스트. 리문·김현민·한지연은 각 16장의 싱글을 제작·발매했고, AI 아티스트 SeeJun이 새 라인에 있습니다.</p>
+          <p class="shead__txt" data-i18n="at.txt">에이디엔뮤직과 함께 음반을 만드는 아티스트. 리문과 한지연은 각 16장의 싱글을 제작·발매하며 꾸준히 새 앨범을 내고 있습니다.</p>
         </div>
       </div>
 
@@ -1513,29 +1522,11 @@
         </li>
 
         <li class="artist reveal">
-          <figure class="artist__media"><img src="assets/img/artists/kim-hyunmin.webp" alt="Kim Hyunmin (김현민) — Singer" width="800" height="1200" loading="lazy" decoding="async"></figure>
-          <div class="artist__body">
-            <h3 class="artist__name">KIM HYUNMIN<em data-i18n="at.2.ko">김현민</em></h3>
-            <p class="artist__role" data-i18n="at.2.role">Singer</p>
-            <p class="artist__meta" data-i18n="at.2.meta">싱글 16장 제작 · 발매</p>
-          </div>
-        </li>
-
-        <li class="artist reveal">
           <figure class="artist__media"><img src="assets/img/artists/han-jiyeon.webp" alt="Han Jiyeon (한지연) — Singer · Lyricist" width="800" height="1200" loading="lazy" decoding="async"></figure>
           <div class="artist__body">
-            <h3 class="artist__name">HAN JIYEON<em data-i18n="at.3.ko">한지연</em></h3>
-            <p class="artist__role" data-i18n="at.3.role">Singer · Lyricist</p>
-            <p class="artist__meta" data-i18n="at.3.meta">싱글 16장 제작 · 발매</p>
-          </div>
-        </li>
-
-        <li class="artist reveal">
-          <figure class="artist__media"><img src="assets/img/artists/seejun.webp" alt="SeeJun — AI Artist, debut single 100일의 꿈" width="800" height="1200" loading="lazy" decoding="async"></figure>
-          <div class="artist__body">
-            <h3 class="artist__name">SEEJUN</h3>
-            <p class="artist__role" data-i18n="at.4.role">AI Artist</p>
-            <p class="artist__meta" data-i18n="at.4.meta">첫 싱글 〈100일의 꿈〉</p>
+            <h3 class="artist__name">HAN JIYEON<em data-i18n="at.2.ko">한지연</em></h3>
+            <p class="artist__role" data-i18n="at.2.role">Singer · Lyricist</p>
+            <p class="artist__meta" data-i18n="at.2.meta">싱글 16장 제작 · 발매</p>
           </div>
         </li>
       </ul>
@@ -2001,7 +1992,7 @@
 
 <a class="kakaofab" href="https://open.kakao.com/o/sJmXq9Yi" target="_blank" rel="noopener" data-i18n-aria="contact.kakaoCta" aria-label="오픈카톡 상담"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3C6.9 3 3 6.1 3 10c0 2.4 1.5 4.5 3.8 5.9-.2.9-.8 2.6-.9 3 0 .4.3.5.6.3.4-.3 2.6-1.8 3.3-2.3.7.1 1.4.2 2.2.2 5.1 0 9-3.1 9-7s-3.9-7-9-7z" fill="currentColor"/></svg><span data-i18n="contact.kakaoCta">오픈카톡 상담</span></a>
 
-<script src="assets/js/i18n.js?v=35" defer></script>
-<script src="assets/js/main.js?v=29" defer></script>
+<script src="assets/js/i18n.js?v=36" defer></script>
+<script src="assets/js/main.js?v=30" defer></script>
 </body>
 </html>
