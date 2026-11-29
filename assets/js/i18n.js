@@ -105,6 +105,7 @@
     "about.credLabel": "Certification",
     "about.credTitle": "Certified Music Psychological Counselor",
     "about.credDesc": "In vocal directing and in every conversation about the work, we read the voice and the feeling behind it.",
+    "about.areas": "Looking for a recording studio in Guri or Namyangju — the studio sits at 8-9 B1, Jangja-daero 1beon-gil, Guri-si, Gyeonggi-do (Gyomun-dong). Visits from Deokso, Hanam and eastern Seoul work too, and vocal recording, composition, arrangement, mixing, mastering, MR production, commercial and CM song production, plus distribution and copyright registration advice all happen in one place.",
 
     "gear.eyebrow": "Equipment",
     "gear.h2": "Studio equipment",
@@ -163,14 +164,15 @@
     "form.sent": "Send it from your mail app once it opens. If nothing opens, write to adnmusic2018@gmail.com.",
 
     "foot.tagline": "From the first note to the final master,<br>in one continuous flow.",
+    "foot.areas": "Recording studio in Guri · Namyangju · Composition · Vocal recording · MR production · Commercial and CM song production · Music distribution and copyright registration — ADN MUSIC STUDIO (에이디엔뮤직), CEO Yeom Changjun, a.k.a. CigarJack (8-9 / 8to9)",
     "foot.top": "Back to top",
     "biz.name": "Business",
     "biz.ceo": "CEO",
     "biz.reg": "Registration no.",
     "biz.addr": "Address",
 
-    "meta.title": "ADN Music Studio | Composition, Mixing & Mastering",
-    "meta.desc": "ADN Music Studio — 156+ tracks released, 88+ albums, 119 works registered with KOMCA. Composition, arrangement, recording, mixing, mastering and commercial music for Lotte Wellfood and LG Electronics."
+    "meta.title": "ADN Music Studio | Recording Studio in Guri, Korea — Composition, Mixing & Mastering",
+    "meta.desc": "ADN Music Studio (에이디엔뮤직) — a recording studio in Guri and Namyangju, Korea. Vocal recording, composition, arrangement, mixing, mastering, MR and commercial/CM song production, music distribution and copyright registration advice. 156+ tracks released, 88+ albums, 119 KOMCA works, and work for Lotte Wellfood and LG Electronics."
   };
 
   var JA = {
@@ -276,6 +278,7 @@
     "about.credLabel": "資格",
     "about.credTitle": "音楽心理カウンセラー資格保有",
     "about.credDesc": "ボーカルディレクションや制作のご相談では、声とその奥の感情を読むことを大切にしています。",
+    "about.areas": "九里（クリ）・南楊州でレコーディングスタジオや作曲・ミックスをお探しなら — スタジオは京畿道九里市長者大路1番ギル8-9 B1（校門洞）にあります。南楊州徳沼・河南・ソウル東部からのご来訪も可能で、ボーカル録音・作曲・編曲・ミックス・マスタリング・MR制作・広告音楽（CMソング）制作、音源流通・著作権登録のご相談まで一か所で行います。",
 
     "gear.eyebrow": "機材",
     "gear.h2": "スタジオ機材",
@@ -334,14 +337,15 @@
     "form.sent": "メールアプリが開いたらそのまま送信してください。開かない場合は adnmusic2018@gmail.com までお送りください。",
 
     "foot.tagline": "音楽のはじまりから仕上げまで、<br>一つの流れで制作します。",
+    "foot.areas": "九里のレコーディングスタジオ · 南楊州 · 作曲 · ボーカル録音 · MR制作 · 広告音楽・CMソング制作 · 音源流通・著作権登録 — ADN MUSIC STUDIO（에이디엔뮤직）、代表 シガージャック（CigarJack · 8-9 · 8to9）塩昌俊",
     "foot.top": "ページ上部へ",
     "biz.name": "商号",
     "biz.ceo": "代表",
     "biz.reg": "事業者登録番号",
     "biz.addr": "住所",
 
-    "meta.title": "ADN MUSIC STUDIO | 作曲・ミックス・マスタリング",
-    "meta.desc": "ADN MUSIC STUDIO（ADN MUSIC／韓国）— 156曲以上のリリース、88枚以上のアルバム、KOMCA 119曲登録。作曲・編曲・録音・ミックス・マスタリング、広告音楽。"
+    "meta.title": "ADN MUSIC STUDIO | 韓国・九里のレコーディングスタジオ — 作曲・ミックス・マスタリング",
+    "meta.desc": "ADN MUSIC STUDIO（에이디엔뮤직）— 韓国・九里／南楊州のレコーディングスタジオ。ボーカル録音・作曲・編曲・ミックス・マスタリング・MR制作・広告音楽（CMソング）制作、音源流通・著作権登録のご相談。156曲以上のリリース、88枚以上のアルバム、KOMCA 119曲登録。ロッテウェルフード・LG電子の制作実績。"
   };
 
   var DICT = { en: EN, ja: JA };

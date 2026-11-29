@@ -785,6 +785,7 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
   padding-top:5px;min-width:74px;
 }
 .credential__k::after{content:"";width:18px;height:1px;background:currentColor;opacity:.45}
+.areas{padding-top:10px;font-size:.82rem;line-height:1.85;color:var(--dim);max-width:70ch;word-break:keep-all}
 .credential__t b{
   display:block;font-size:clamp(.94rem,1.15vw,1.04rem);font-weight:700;
   letter-spacing:-.015em;line-height:1.45;color:var(--paper);
@@ -957,6 +958,7 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
   font-size:.68rem;color:var(--mute);
 }
 .foot__biz i{color:rgba(124,119,112,.8);margin-right:4px}
+.foot__areas{padding-top:14px;font-size:.68rem;line-height:1.9;color:var(--mute);max-width:80ch}
 .foot__biz a:hover{color:var(--paper)}
 .foot__biz a,.clines dd a,.form__note{overflow-wrap:anywhere}
 .foot__bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:18px;
