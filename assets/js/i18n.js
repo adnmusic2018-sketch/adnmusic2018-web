@@ -25,9 +25,10 @@
     "hero.cta": "Start a project",
     "hero.cta2": "Selected work",
     "hero.recent": "Recent releases",
-    "stats.years": "Years",
-    "stats.producers": "Producers",
-    "stats.tracks": "Tracks a year",
+    "hero.b2bK": "B2B · Brand & media credits",
+    "stats.releases": "Tracks",
+    "stats.albums": "Albums",
+    "stats.komca": "KOMCA works",
 
     "work.eyebrow": "Selected Work",
     "work.h2": "Selected work",
@@ -96,10 +97,10 @@
 
     "about.eyebrow": "Studio",
     "about.h2": "Eight years, three producers,<br>a hundred tracks a year.",
-    "about.txt": "Eight years, three producers, 100+ tracks a year.",
+    "about.txt": "156+ tracks released, 88+ albums, 119 works registered with KOMCA.",
     "about.n1": "Judgement built over eight years. A standard that holds across genres.",
     "about.n2": "Three producers. The right one takes the song, and we check each other.",
-    "about.n3": "Over a hundred tracks a year. Arrangement, recording, mixing and mastering in one flow.",
+    "about.n3": "A catalogue of 156+ tracks. Arrangement, recording, mixing and mastering in one flow.",
     "about.n4": "One team designs it from beginning to end. It is never handed off midway.",
     "about.credLabel": "Certification",
     "about.credTitle": "Certified Music Psychological Counselor",
@@ -169,7 +170,7 @@
     "biz.addr": "Address",
 
     "meta.title": "ADN Music Studio | Composition, Mixing & Mastering",
-    "meta.desc": "ADN Music Studio — composition, arrangement, recording, mixing, mastering and AI track retracking. Eight years, 100+ tracks a year. Rates, equipment and selected credits."
+    "meta.desc": "ADN Music Studio — 156+ tracks released, 88+ albums, 119 works registered with KOMCA. Composition, arrangement, recording, mixing, mastering and commercial music for Lotte Wellfood and LG Electronics."
   };
 
   var JA = {
@@ -195,9 +196,10 @@
     "hero.cta": "制作のご相談",
     "hero.cta2": "主な作品",
     "hero.recent": "最近の作品",
-    "stats.years": "年",
-    "stats.producers": "プロデューサー",
-    "stats.tracks": "年間制作曲数",
+    "hero.b2bK": "B2B・ブランド／メディア実績",
+    "stats.releases": "リリース曲",
+    "stats.albums": "アルバム",
+    "stats.komca": "KOMCA登録曲",
 
     "work.eyebrow": "Selected Work",
     "work.h2": "主な作品",
@@ -266,10 +268,10 @@
 
     "about.eyebrow": "スタジオ",
     "about.h2": "8年、3人のプロデューサー、<br>年間100曲。",
-    "about.txt": "8年、3人のプロデューサー、年間100曲以上。",
+    "about.txt": "156曲以上のリリース、88枚以上のアルバム、KOMCA 119曲登録。",
     "about.n1": "8年で積み上げた判断。ジャンルが違っても通じる基準があります。",
     "about.n2": "3人のプロデューサー。曲に合う人が担当し、互いにチェックします。",
-    "about.n3": "年間100曲以上。編曲・録音・ミックス・マスタリングを一つの流れで。",
+    "about.n3": "156曲以上のカタログ。編曲・録音・ミックス・マスタリングを一つの流れで。",
     "about.n4": "最初から最後まで一つのチームが設計します。途中で引き継ぎません。",
     "about.credLabel": "資格",
     "about.credTitle": "音楽心理カウンセラー資格保有",
@@ -339,7 +341,7 @@
     "biz.addr": "住所",
 
     "meta.title": "ADN MUSIC STUDIO | 作曲・ミックス・マスタリング",
-    "meta.desc": "ADN MUSIC STUDIO（ADN MUSIC／韓国）— 作曲・編曲・録音・ミックス・マスタリング、AI生成曲のリトラッキング。8年、年間100曲以上の制作。料金・機材・主な作品をご覧いただけます。"
+    "meta.desc": "ADN MUSIC STUDIO（ADN MUSIC／韓国）— 156曲以上のリリース、88枚以上のアルバム、KOMCA 119曲登録。作曲・編曲・録音・ミックス・マスタリング、広告音楽。"
   };
 
   var DICT = { en: EN, ja: JA };
