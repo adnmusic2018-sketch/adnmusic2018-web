@@ -505,3 +505,40 @@
     history.replaceState(null, '', id);
   });
 })();
+
+/* ---------- hero brand lockup: pointer tilt ---------- */
+(function () {
+  var brand = document.querySelector('.hero .b3');
+  if (!brand) return;
+  var obj = brand.querySelector('[data-b3]');
+  var hero = brand.closest('.hero');
+  if (!obj || !hero) return;
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var base = getComputedStyle(brand);
+  var rx = parseFloat(base.getPropertyValue('--rx')) || 8;
+  var ry = parseFloat(base.getPropertyValue('--ry')) || -12;
+  var tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
+
+  function frame() {
+    cx += (tx - cx) * 0.075;
+    cy += (ty - cy) * 0.075;
+    brand.style.setProperty('--ry', (ry + cx * 6).toFixed(2) + 'deg');
+    brand.style.setProperty('--rx', (rx - cy * 5).toFixed(2) + 'deg');
+    if (Math.abs(tx - cx) > 0.0015 || Math.abs(ty - cy) > 0.0015) {
+      raf = requestAnimationFrame(frame);
+    } else {
+      raf = 0;
+    }
+  }
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+
+  hero.addEventListener('pointermove', function (e) {
+    var r = hero.getBoundingClientRect();
+    tx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+    ty = ((e.clientY - r.top) / r.height - 0.5) * 2;
+    kick();
+  }, { passive: true });
+  hero.addEventListener('pointerleave', function () { tx = 0; ty = 0; kick(); });
+})();

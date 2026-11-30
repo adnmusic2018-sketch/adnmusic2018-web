@@ -1289,3 +1289,150 @@ html[lang="ja"] .hero__title{font-size:clamp(1.28rem,2.1vw,2rem)}
   .js .reveal{opacity:1;transform:none}
   .hero__bg img{transform:none}
 }
+/* =====================================================================
+   HERO BRAND LOCKUP — 3D extruded wordmark (mock 2026-11-30)
+   dark chrome · brushed silver · studio specular + pointer tilt
+   ===================================================================== */
+.hero__brand{
+  flex:1 1 auto;
+  display:grid;
+  place-items:center;
+  min-height:0;
+}
+.hero__eyebrow{margin-bottom:0}
+
+.b3{
+  --fs:clamp(96px,15.2vw,224px);
+  --depth:calc(var(--fs) * .34);
+  --rx:8deg;
+  --ry:-12deg;
+  --b3-face:
+    radial-gradient(56% 40% at 50% 10%,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 62%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.055) 0 1px,rgba(0,0,0,.07) 1px 2px),
+    linear-gradient(180deg,
+      #eef3f8 0%,#a2acb7 3.5%,#4f5761 8%,#2b3138 17%,#3d444c 28%,#ccd5de 34%,
+      #6e7781 40%,#1d2126 52%,#0f1216 66%,#3a414a 80%,#8f99a4 88%,#454d56 94%,#23272c 100%);
+  --b3-sub:rgba(242,239,233,.55);
+  position:relative;
+  display:flex;
+  justify-content:center;
+  width:100%;
+  padding-block:clamp(6px,1.6vh,18px);
+  pointer-events:none;
+  -webkit-user-select:none;
+  user-select:none;
+}
+.b3__halo{
+  position:absolute;left:50%;top:50%;
+  width:min(1240px,128%);height:min(780px,220%);
+  transform:translate(-50%,-50%);
+  z-index:-1;
+  background:radial-gradient(50% 50% at 50% 50%,rgba(8,8,10,.62) 0%,rgba(8,8,10,.3) 48%,rgba(8,8,10,0) 74%);
+}
+.b3__scene{
+  perspective:1900px;
+  perspective-origin:50% 42%;
+  transform-style:preserve-3d;
+}
+.b3__obj{
+  position:relative;
+  transform-style:preserve-3d;
+  transform:rotateX(var(--rx)) rotateY(var(--ry));
+}
+.b3__word{
+  position:relative;
+  display:grid;
+  transform-style:preserve-3d;
+  font-family:var(--latin);
+  font-size:var(--fs);
+  font-weight:800;
+  line-height:1.14;
+  margin-block:-.15em;
+  letter-spacing:-.03em;
+  white-space:nowrap;
+  text-rendering:geometricPrecision;
+  font-variant-ligatures:none;
+  font-kerning:none;
+}
+.b3__x{
+  grid-area:1/1;
+  display:block;
+  transform:translateZ(calc(var(--depth) * var(--t,0)));
+}
+.b3__x--face{
+  transform:translateZ(calc(var(--depth) * .012));
+  background-image:var(--b3-face);
+  background-size:100% .95em;
+  background-position:0 .12em;
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+}
+.b3__x--sheen{
+  transform:translateZ(calc(var(--depth) * .02));
+  background-image:linear-gradient(103deg,rgba(255,255,255,0) 34%,rgba(255,255,255,.7) 45%,rgba(255,255,255,.16) 51%,rgba(255,255,255,0) 59%);
+  background-size:280% 100%;
+  background-position:140% 0;
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  opacity:.38;
+  animation:b3-sweep 13s cubic-bezier(.45,0,.25,1) infinite;
+}
+@keyframes b3-sweep{
+  0%,64%{background-position:140% 0}
+  100%{background-position:-50% 0}
+}
+.b3__sub{
+  margin-top:calc(var(--fs) * .125);
+  display:flex;
+  justify-content:center;
+  gap:.6em;
+  font-family:var(--latin);
+  font-size:calc(var(--fs) * .092);
+  font-weight:600;
+  letter-spacing:.42em;
+  line-height:1;
+  color:var(--b3-sub);
+  text-indent:.42em;
+}
+.b3__ground{
+  position:absolute;left:50%;bottom:calc(var(--fs) * -.005);
+  width:min(820px,74%);height:calc(var(--fs) * .17);
+  transform:translateX(-46%);
+  z-index:-1;
+  background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 72%);
+}
+
+/* alternate finish: polished silver */
+.b3--silver{
+  --b3-face:
+    radial-gradient(56% 40% at 50% 10%,rgba(255,255,255,.5) 0%,rgba(255,255,255,0) 62%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,rgba(0,0,0,.05) 1px 2px),
+    linear-gradient(180deg,
+      #fbfcfe 0%,#dfe5ec 12%,#b6c0ca 26%,#d9e0e7 33%,#ffffff 39%,
+      #bcc5cf 47%,#79828d 58%,#5a636d 70%,#858e99 82%,#e2e8ee 92%,#98a1ab 100%);
+  --b3-sub:rgba(242,239,233,.62);
+}
+
+@media (max-width:900px){
+  .b3{--fs:clamp(92px,30vw,200px);--depth:calc(var(--fs) * .3);--rx:7deg;--ry:-10deg}
+  .b3__sub{font-size:calc(var(--fs) * .105)}
+  .b3__halo{height:200%}
+}
+@media (prefers-reduced-motion:reduce){
+  .b3__x--sheen{animation:none}
+}
+
+/* keep the first screen intact: tighten the gaps the lockup adds */
+@media (min-width:901px){
+  .hero__main{padding-top:clamp(18px,4.2vh,50px)}
+  .b3{padding-block:0}
+  .b3__sub{margin-top:calc(var(--fs) * .1)}
+}
+@media (min-width:901px) and (max-height:840px){
+  .b3{--fs:clamp(80px,13vw,180px)}
+  .hero__main{padding-top:clamp(14px,3.4vh,40px)}
+}
