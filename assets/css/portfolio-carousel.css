@@ -44,3 +44,21 @@
 @media (prefers-reduced-motion: reduce) {
   #portfolio .adn-pf-arrows button {transition:none}
 }
+
+/* Match the original grid's cover width without changing the slide tracks. */
+#pfgrid.is-clamped.adn-pf-swipe .pfcard {
+  width: min(100%, calc(85% + (2 * var(--adn-pf-gap) - 2 * clamp(14px, 1.8vw, 22px) + 4px) / 3));
+}
+@media (721px <= width <= 960px) {
+  #pfgrid.is-clamped.adn-pf-swipe .pfcard { width: 100%; }
+}
+@media (721px <= width <= 760px) {
+  #pfgrid.is-clamped.adn-pf-swipe .pfcard {
+    width: min(100%, calc(76% + (var(--adn-pf-gap) - clamp(14px, 1.8vw, 22px) + 4px) / 2));
+  }
+}
+@media (max-width: 720px) {
+  #pfgrid.is-clamped.adn-pf-swipe .pfcard {
+    width: min(100%, calc(76% + (var(--adn-pf-gap) - 10px + 4px) / 2));
+  }
+}
