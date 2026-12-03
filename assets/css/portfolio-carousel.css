@@ -1,0 +1,46 @@
+/* Selected portfolio: a manual strip in the existing collapsed state. */
+#pfgrid.is-clamped.adn-pf-swipe {
+  --adn-pf-gap: clamp(14px, 2vw, 28px);
+  display:grid;
+  grid-template-columns:none !important;
+  grid-template-rows:repeat(2,minmax(0,auto));
+  row-gap:var(--adn-pf-gap);
+  grid-auto-flow:column;
+  grid-auto-columns:calc((100% - 2 * var(--adn-pf-gap)) / 2.55);
+  column-gap:var(--adn-pf-gap);
+  min-width:0;
+  overflow-x:auto;
+  overflow-y:hidden;
+  overscroll-behavior-x:contain;
+  scroll-snap-type:x mandatory;
+  scrollbar-width:thin;
+  scrollbar-color:var(--line-2,#777) transparent;
+  padding:4px 2px 12px;
+}
+#pfgrid.is-clamped.adn-pf-swipe > .pfitem { scroll-snap-align:start; min-width:0; }
+#pfgrid.is-clamped.adn-pf-swipe .pfcard:focus-visible,
+#portfolio .adn-pf-arrows button:focus-visible {outline:2px solid var(--accent,#e9b371);outline-offset:2px}
+#portfolio .adn-pf-arrows {
+  display:flex;
+  gap:8px;
+  justify-content:flex-end;
+  align-items:center;
+  margin: 0 0 9px;
+}
+#portfolio .adn-pf-arrows[hidden] {display:none}
+#portfolio .adn-pf-arrows button {
+  width:44px;height:44px;
+  border:1px solid var(--line-2,#777); border-radius:50%;
+  display:grid;place-items:center;
+  color:var(--paper,#faf8ed);background:var(--ink-3,#222);
+  cursor:pointer; transition: color .2s, border-color .2s;
+}
+#portfolio .adn-pf-arrows button:hover:not(:disabled) {color:var(--accent,#e9b371);border-color:var(--accent,#e9b371)}
+#portfolio .adn-pf-arrows button:disabled {opacity:.42;cursor:default}
+#portfolio .adn-pf-arrows svg {width:18px;height:18px;display:block}
+@media (max-width: 760px) {
+  #pfgrid.is-clamped.adn-pf-swipe {grid-auto-columns:calc((100% - var(--adn-pf-gap)) / 1.52)}
+}
+@media (prefers-reduced-motion: reduce) {
+  #portfolio .adn-pf-arrows button {transition:none}
+}
